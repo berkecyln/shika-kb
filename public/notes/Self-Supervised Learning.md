@@ -1,0 +1,134 @@
+#DeepLearning #AdvancedDeepLearning #ComputerVision 
+## Definition
+- Self-Supervised Learning allows models to learn **useful representations** from **unlabeled data** using **pretext tasks**, where supervision signals (labels) are derived automatically from the input itself.
+- This is essential when manual annotation is **too expensive or infeasible**, especially for large-scale models like [[Foundation Models]], which require vast, diverse datasets.
+- It enables learning from **structure and regularities** in raw data, forming general-purpose features without relying on external supervision.
+- Unlike purely unsupervised learning, SSL defines a **specific auxiliary task** that guides the model toward learning discriminative and semantically rich features.
+- Properties:
+	- Avoids costly manual labeling.
+	- Leverages **massive unstructured data** (images, videos, text).
+	- Often **computationally intensive** due to scale.
+	- Bridges the gap between supervised and unsupervised paradigms.
+- Example Usage:
+	- In [[Transfer Learning]], SSL pre-trains models to learn general features that are transferred to downstream tasks with minimal labeled data.
+	- In [[Foundation Models]], SSL enables large models to scale across modalities and domains using freely available unlabeled data.
+## Process
+![[sel-supervised-paradigrim.png|500]]
+- **Step 1: Self-supervised pre-training**
+	- Train on a **proxy task** with pseudo-labels automatically generated from the data.
+	- Use large volumes of **unlabeled data**, often easier and cheaper to obtain.
+	- Goal is to learn transferable representations useful for other tasks.
+- **Step 2: Fine-tuning on target task**
+	- Use a **small labeled dataset** for the task of interest.
+	- Remove or adapt final layers of the pre-trained model and apply **transfer learning**, e.g.:
+		- Linear classification head  
+		- Lightweight MLP head  
+		- Adapter modules  
+		- Optionally freeze or fine-tune the encoder  
+	- Evaluate the learned representations by measuring performance on the downstream task.
+## Tasks:
+#### Visual Common Sense Tasks:
+- These tasks aim to teach models **semantic and spatial understanding** of images by solving structured proxy tasks (e.g., rotation prediction, context prediction).
+- The goal is not high accuracy on the proxy task, but to learn **useful features** that can transfer to downstream applications like classification or detection.
+- **Idea:**
+	- Models are forced to learn good features about natural images.
+	- These features emerge as byproduct of solving challenges without using labels.
+	- What matters is not task performance, but the **quality of learned representations**.
+- **Limitations:**
+	- Task design is **domain-specific** and often based on human intuition.
+	- Crafting effective proxy tasks is **tedious** and may involve trial and error.
+	- Learned features may be **too narrow** and fail to generalize.
+- **Rotation Prediction**:
+	- **Task**: Predict the correct rotation angle (0°, 90°, 180°, 270°) of a rotated input image.
+	- **Goal**: Learn high-level semantics and spatial orientation of objects.
+	- **Representation learned**: Encodes spatial layout and object identity.
+	- **Example**: An image of a bird rotated 180° must be classified as such.
+- **Context Prediction**:
+	- **Task**: Predict the relative position of a patch (from a 3×3 grid) given a reference patch.
+	- **Goal**: Encourage learning of spatial and structural information in natural images.
+	- **Representation learned**: Contextual relations between local image parts.
+	- **Example**: Predicting that patch #3 is above patch #5 in an image grid.
+- **Jigsaw Puzzle**:
+	- **Task**: Solve a shuffled 3×3 grid of patches by predicting the correct permutation.
+	- **Goal**: Learn object-level representations by reasoning about spatial configurations.
+	- **Representation learned**: Coarse-to-fine object structure and spatial consistency.
+	- **Example**: Given a shuffled image of a tiger, predict how to reorder patches to reconstruct the original layout.
+	- **Shortcuts**:
+		- To ensure that models **truly learn semantics**, it's important to avoid relying on **shortcuts** that exploit low-level statistics:
+		- **Low-level statistics**: Neighboring patches may have similar mean/variance.  
+			- *Solution*: Normalize mean/variance of patches.
+		- **Edge continuity**: Models can use edge alignment to cheat.  
+			- *Solution*: Apply random jitter (random displacement of patch locations) or padding to patch positions.
+		- **Chromatic aberration**: Color channel shifts from lens artifacts.  
+			- *Solution*: Convert to grayscale or shift channels randomly.
+#### [[Contrastive Learning]]:
+- Learn representations by comparing **positive pairs** (different views of the same input) vs. **negative pairs** (different inputs).
+- Encourages models to **pull similar instances together** and **push dissimilar ones apart** in feature space.
+- Common loss: InfoNCE.
+- Backbone encoders often use different data augmentations (SimCLR) or momentum encoders (MoCo).
+- Contrastive learning models may **collapse** if the contrast between positives and negatives is weak or the number of negatives is too small.
+#### [[Self-Distillation]]:
+- Learn by aligning the outputs of a **student** network with a **teacher** network, using no external labels.
+- The teacher is updated as an **Exponential Moving Average (EMA)** of the student to provide stable targets.
+- Unlike [[Contrastive Learning]], it **does not require negative pairs** or large batch sizes.
+- Solves representation collapse by using **centering** (normalizing teacher outputs) and **sharpening** (low-temperature softmax) to preserve structure and diversity in the learned features.
+#### Generative Reconstruction:
+- Reconstruct missing or corrupted parts of the input from its remaining context.
+- **Context Encoders (Inpainting):**
+	- **Task:** Predict a large masked region using only its surrounding pixels.  
+	- **Goal:** Force the model to capture high-level semantics and object structure. 
+	![[ınpainting.png]]
+- **[[Autoencoders]]:** 
+	- Learn reconstruct inputs by encoding them into compact latent representation and then decoding back to the original data, using the reconstruction error as the training signal.
+- **[[Diffusion Models]]:** 
+	- Train a network to iteratively denoise progressively noised versions of an image, learning the reverse diffusion steps to recover the original data.  
+- **Masked Image Modeling (MIM):**
+	- Mask a subset of image patches, encode visible ones, and reconstruct the masked regions.
+	- **Reconstruction targets:** pixels, discrete tokens, or feature vectors.
+	- **Variations in masking ratio** (e.g. 15–50 %) and encoder–decoder symmetry.
+	- Example design: **MAE (Masked Autoencoder)**
+		![[mae.png]]
+	    - Uses the MIM framework with a **very high masking ratio** (≈ 75 % of patches).
+	    - **Semantics vs. Compression:**
+		    - Traditional autoencoders typically do not learn semantically meaningful features because the reconstruction loss focuses on **compression**.
+		    - **Masking** forces the encoder to care more about **semantics**, as the new content (missing patches) must be generated by the decoder based on the encoded context.
+	    - Inserts a **learnable mask token** at each masked position:
+			- All mask tokens share the same learned embedding, plus a **positional embedding** to indicate their location.
+			- This token tells the decoder exactly which patches to reconstruct.
+	    - Employs an **asymmetric encoder–decoder**:  
+			- The encoder processes only the unmasked patches (≈ 25 %)  
+			- A lightweight decoder reconstructs all masked patches from that compressed representation.
+	    - **Key benefits over generic MIM**:  
+			- **Compute efficiency:** encodes far fewer tokens → lower FLOPs (floating-point operations) and memory.  
+			- **Focused representation learning:** heavy masking forces the encoder to capture robust global context.
+#### Tasks Beyond Vision:
+- **Point Clouds:**
+    - Contrastive Learning Methods:
+        - **PointContrast->** learns point-level features by contrasting local neighborhoods across different 3D views.
+        - **DepthContrast ->** uses multiple depth projections to form positive and negative pairs for robust geometry embedding.
+        - **TARL ->** applies transformer-based adversarial self-supervision to capture global and local structure in raw point clouds.
+    - Masked point cloud modeling methods:
+        - **BEV-MAE ->** masks bird’s-eye-view grid tokens and reconstructs them via an asymmetric autoencoder to learn scene layout.
+        - **NOMAE ->** masks subsets of points and uses a decoder to reconstruct their features, enforcing global shape understanding.
+- **Audio:**
+    - Contrastive learning methods:
+        - **Contrastive Predictive Coding ->** predicts future audio embeddings from past context and contrasts against negatives for temporal features.
+        - **Multi-Format ->** aligns embeddings from waveform and spectrogram views using contrastive objectives to learn robust audio representations.
+    - Masked audio modeling methods:
+        - **AudioMAE ->** masks random spectrogram patches and reconstructs them with an asymmetric autoencoder to capture acoustic structure.
+- **Video:**
+    - **Video coloring ->** learns scene semantics by colorizing grayscale frames, forcing understanding of object and texture.
+    - **Time contrastive learning ->** contrasts adjacent video clips with distant clips to model motion dynamics.
+    - Masked image modeling methods:
+        - **VideoMAE ->** masks spatio-temporal video cubes and reconstructs them with a ViT-based autoencoder for efficient video representation.
+        - **SiamMAE -> ** uses siamese encoders on different masked video views to learn consistent embeddings without reconstruction loss.
+        - **V-JEPA ->** predicts high-level target features from masked spatio-temporal tokens, focusing on semantic coherence over pixel reconstruction.
+## Advantages
+- **Data Efficiency**:
+	- Enables learning from abundant unlabeled data, reducing the need for labeled datasets.
+- **Generalization**:
+	- Models pre-trained with SSL often generalize better to downstream tasks.
+- **Transfer Learning**:
+	- Pre-trained SSL models serve as a strong foundation for fine-tuning on smaller, labeled datasets.
+- **Scalability**:
+	- Can scale to large datasets (e.g., ImageNet, YouTube videos, text corpora).

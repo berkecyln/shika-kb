@@ -1,0 +1,58 @@
+#MachineLearning #DeepLearning 
+## Definition:
+- When [[Hyperparameter Optimization (HPO)]] does not rely on any internal details of the model, it is referred to as **black-box optimization**. 
+- This approach has no knowledge of the internal structure or configuration of the model's hyperparameters.
+- It only uses the **input values** (hyperparameter configurations) and **output metrics** (e.g., validation error or performance score) to optimize the hyperparameters.
+- Note: Can suffer from curse of dimensionality since it basically use a machine learning algorithm.
+- **Properties:**
+	- Applicable to any machine learning algorithm, regardless of its complexity or architecture.
+	- Works iteratively by proposing new hyperparameter config. and evaluating their performance.
+	- Can be computationally expensive as it explores a potentially large hyperparameter space.
+## Types:
+- **Grid Search:**
+	- Grid Search systematically explores the hyperparameter space by evaluating all possible combinations of predefined hyperparameter values.
+	- Can handle all types of data
+	- **Example**: 
+		- For a learning rate $\eta \in [0.01, 0.1, 0.2]$ and regularization strength $\lambda \in [0.001, 0.01, 0.1]$, it evaluates all 9 combinations of $(\eta, \lambda)$.
+	- **Pros**: Exhaustive and guarantees finding the best combination within the grid.
+	- **Cons**: Computationally expensive, especially in high-dimensional spaces.
+- **Random Search:**
+	- Random Search randomly samples hyperparameter combinations from a defined distribution for a fixed number of iterations.
+	- Can handle all types of data
+	- **Example**:
+		- For learning rate $\eta \in [0.01, 0.2]$ and regularization strength $\lambda \in [0.001, 0.1]$, it samples a random subset of combinations like $(\eta=0.05, \lambda=0.007)$.
+	- **Pros**: More efficient than Grid Search for high-dimensional spaces.
+	- **Cons**: Does not guarantee finding the optimal combination.
+- **[[Evolutionary Algorithms (EAs)]]:**
+	- Evolutionary Algorithms (EAs) are population-based optimization techniques inspired by natural evolution. 
+	- They iteratively improve candidate solutions through:
+		- **Selection** (favoring high-performing "parents"),
+		- **Variation** (mutation/crossover to create "offspring"),
+		- **Replacement** (updating the population).
+- **[[Bayesian Optimization]]:**
+	- BO is an iterative optimization method used for expensive black-box functions. 
+	- It builds a [[Surrogate Model]] (e.g., Gaussian Process) to approximate the objective function and uses an [[Acquisition Function]] to balance exploration and exploitation. 
+	- BO sequentially proposes hyperparameter configurations to minimize or maximize the objective while reducing the number of costly evaluations.
+- **[[Tree of Parzen Estimators (TPE)]]**:
+	- TPE is a Bayesian optimization method that models good and bad hyperparameter configurations separately and chooses new ones by maximizing their likelihood ratio.
+	- Efficient for high-dimensional and mixed-type spaces.
+- **Covariance Matrix Adaptation Evolution Strategy (CMA-ES)**: ^b93ea3
+	- CMA-ES is a **population-based optimization algorithm** that evolves solutions over generations using a multivariate Gaussian distribution.
+	- It try to achieve: Maintain diversity while Improve fitness of population
+	- Uses a **Gaussian distribution** to model where the best solutions are likely to be.
+	- Continuously adapts the search strategy based on feedback from previous solutions.
+	- **Pros**:
+	    - Effective for **non-convex, noisy, or high-dimensional** problems.
+	    - Adapts the search distribution toward promising regions.
+	    - Well parallelized.
+	    - Purely continuous. 
+	- **Cons**:
+	    - Computationally expensive with large populations or high dimensions.
+## Speedup Techniques:
+-  **[[Meta-Learning for HPO]]:** 
+	- Leverages knowledge from previous datasets to guide hyperparameter tuning on new datasets.
+-  **[[Predicting Learning Curves]]:**
+	-  Predicts the performance of hyperparameter configurations early in training to terminate unpromising ones.
+-  **[[Multi-Fidelity Optimization]]:**
+	- Accelerates HPO by evaluating configurations on cheaper approximations (e.g., fewer epochs, smaller datasets) before committing full resources.
+	- ==Its becomes more like a Gray-box Search==

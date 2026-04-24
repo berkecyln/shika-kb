@@ -1,0 +1,100 @@
+#ComputerVision
+## Definition
+- In  [[Computer Vision]] optical flow is apparent motion of objects, surfaces, and edges described as a dense vector field $(u,v)$ at every pixel $(x,y,t)$.
+- **Task:** 
+	- Takes two consecutive frames as input and outputs a motion vector for every single pixel in the image.
+- **Problem:** 
+	- Determining the exact **Correspondence** (which pixel in Frame 2 matches a pixel in Frame 1). 
+	- Ideally requires solving for two unknowns $(u,v)$ with only one brightness constraint.
+- **Main Idea:** 
+	- Cast as a **[[Variational Methods|Variational]] Problem** (Energy Minimization). 
+	- We define a global Energy function that balances two competing rules:
+		- Matching the pixel brightness/gray value (Data Term) 
+		- Keeping neighboring motion consistent (Smoothness Term)
+	- ==Note:== See [[Horn-Schunck Model#Assumptions]] for detailed explanations
+- One the most famous benchmark in Optical Flow is **Yosemite Test Sequence:** ^143580
+	- Its a fly-through of the Yosemite Valley with clouds in the sky.
+	- Its like a final exam for the Optical flow algorithms.
+	- It includes several hard problems like:
+		- **Illumination Changes:** The clouds in the sky change brightness as they move (breaking the "Brightness Constancy" rule)
+		- **Motion Discontinuities:** There are sharp edges where the mountains meet the sky. The mountains move fast, the sky moves slowly. This creates a "rip" in the flow field.
+		- **Occlusions:** As the camera moves, parts of the background get hidden behind the mountains
+		- **Large Displacements:** The camera moves quickly, causing pixels to jump far between frames (breaking the "Linearization" shortcut).
+		![[yosemite-test-sequence.png|500]]
+## Methods
+#### Variational Methods:
+- One of the first and most basic method is : **[[Horn-Schunck Model]]**
+- Base Horn-Schunck Model fails the Yosemite Test Sequence and resulted really dirty, blurred and errored optical flow map
+- Example of Limitations via Yosemite Test Sequence:![[limitations-of-horn-schunck-method.png|500]]
+- To address these [[Horn-Schunck Model#Limitations|limitations]] several advancements are introduced
+- However, even using coarse-to-fine (continuation) method with Horn-Schunck (variational) method still has some problems in large displacements problem:
+	- Small Structures get smoothed away at coarse levels of pyramid
+	- If their independent motion is too fast to be estimated at the level where they appear we end up in wrong local minimum
+#### Combinatorial Methods:
+- These methods try to solve large displacements problem that Variational methods can't fully solve via doing a global search between frames.
+	- They don't care about "nearby." They take a specific feature (like a unique corner or a pattern) and scan the **entire** second image to find its twin.
+- **Method1: Nearest Neighbor Matching**
+	- Most basic form of combinatorial matching, simply search for the "twin" of every pixel.
+	- **Goal:** For every single point in **Image 1**, scan **Image 2** to find the "best matching point".
+	- **Features:** We cannot just match single pixels (a blue pixel matches _any_ blue pixel). We must match "features" that are somewhat unique.
+		- **Patches:** Small squares of image content.
+		- **SIFT/HOG:** Hand-crafted mathematical descriptors.
+		- **CNN Features:** Features learned by a neural network.
+	- **Complexity:**
+		- **Naive Approach:** Comparing every pixel to every other pixel, the complexity is $\mathcal{O}(N^2)$, which is incredibly slow.
+		- **Efficient Approach:** Using "Approximate Nearest Neighbor" algorithms, this can be reduced to $\mathcal{O}(N \log N)$.
+	- **Problem:** There is **no regularity constraint**.
+		- If we have a blue sky, a blue pixel at the top left might randomly "match" with a blue pixel at the bottom right just because they look identical. 
+		- There is nothing stopping the vectors from pointing in random directions.
+- **Method 2: Adding Spatial Constraints**
+	- To solve the chaos of random matching, we add a rule: **Neighbors must move together.**
+	- **Goal:** If Point A matches to Point B, then the neighbors of A should probably match to the neighbors of B. 
+		- This enforces "Smoothness" on the displacement field.
+	- **Mathematical Formulation:** 
+		- **Integer Quadratic Program (IQP):** We try to minimize $$\min_{u \in \mathbb{Z}^N} \: (c^\top u + u^\top Q u)$$
+		
+			- **Unary Cost ($c^\top u$):** The cost of assigning a specific label (motion vector) to a specific pixel. basically, "Does this match look right?".
+			- **Pairwise Cost ($u^\top Q u$):** The cost of having two different labels next to each other. basically, "Do these neighbors have similar motion?".
+	- **Problem:** Solving this global optimization perfectly is **NP-hard**. 
+		- It is extremely computationally expensive to solve for every pixel in a grid.
+#### Variational + Combinatorial Methods:
+- Both methods has strengths and lacks:
+	- Variational Methods provide subpixel accuracy however cant handle large displacements well.
+		- Subpixel accuracy -> motion vector can be between pixels (more accurate)
+	- Combinatorial methods handle large displacements well but they are pixel accurate and NP hard
+		- Pixel accuracy -> motion vector must be center of the pixel
+	- So combining both methods and try to cover their lacks by strengths.
+- **Large Displacement Optical Flow (LDOF):**
+	- It combines Variational and Combinatorial methods in one method and formula.
+		- **Combinatorial method** used to find the long jumps (large displacements) of distinct features.
+		- **Variational method** used to calculate precise, su·bpixel-accurate motion for the whole image.
+		- It inserts the matches found by the Combinatorial part as "soft constraints" into the Variational energy function.
+		- It effectively tells the smooth flow: "Try to be smooth, but also try to reach this specific point I found far away."
+	- **Mathematical Formulation:** $$E(w) = \underbrace{\int \Psi(|I_2(x+w) - I_1(x)|^2) dx}_{\text{Brightness}} + \gamma \underbrace{\int \Psi(|\nabla I_2(x+w) - \nabla I_1(x)|^2) dx}_{\text{Gradient}} + \alpha \underbrace{\int \Psi(|\nabla u(x)|^2 + |\nabla v(x)|^2) dx}_{\text{Smoothness}} + \beta \underbrace{\int \rho(x) \Psi( (u(x) - \mathbf{u'(x)})^2 + (v(x) - \mathbf{v'(x)})^2 ) dx}_{\text{Descriptor Matching}}$$
+		- Brightness, Gradient and Smoothness part is form [[Horn-Schunck Model]] formulation (Variational Part).
+		- Descriptor Matching Term is combinatorial part: $$\beta \int \underbrace{\rho(x)}_{\text{Matching Score}} \cdot \underbrace{\Psi}_{\text{Robust Function}} ( \underbrace{ (u(x) - \mathbf{u'(x)})^2 + (v(x) - \mathbf{v'(x)})^2 )}_{\text{Flow}} ) dx$$
+			- **Matching Score ($\rho(x)$)**: Represents the **confidence** of the descriptor match. If the match is reliable (high score), it strongly influences the flow; if weak (low score), the algorithm ignores it.
+			- **Robust Function ($\Psi$)**: Handles **outliers**. If a descriptor match is technically "strong" but physically impossible (wrong), this function prevents it from creating massive errors in the final flow field.
+			- **Flow / Correspondence Vector ($(u(x) - \mathbf{u'(x)})^2 + (v(x) - \mathbf{v'(x)})^2$)**: 
+				- The **target vector** found by the Combinatorial (feature matching) step. It serves as an "anchor" that pulls the smooth variational flow toward the correct long-distance position.
+				- It uses HOG (Histogram of Oriented Gradients) which is a tool that makes possible combinatorial method to recognize an object across large distances.
+				- The values **$u'(x)$ and $v'(x)$** are the direct result of the HOG descriptor matching.
+#### [[Optical Flow with Deep Learning|Deep Neural Network Methods]]:
+- Instead of solving a complex mathematical energy minimization problem for every new image, we train a [[Convolutional Neural Networks|CNN]] on massive synthetic datasets (like "Flying Chairs") to learn how to directly predict optical flow from a pair of images.
+- Deep networks solve the optimization problem once during training rather than at runtime, resulting in a much better **accuracy-runtime trade-off** and better generalization to real-world videos than classical methods.
+	- However now we need training data which other methods not needed before.
+- **Algorithms**
+	- **FlowNetSimple (FlowNetS):** 
+		- A basic "U-Net" architecture that stacks two images as input and lets the network blindly learn to extract features and predict flow.
+	- **FlowNetCorr (FlowNetC):** 
+		- Improves upon FlowNetS by including an explicit **Correlation Layer** that mathematically calculates feature similarities (matching scores) between the two images.
+	- **FlowNet 2.0:** 
+		- Achieves high accuracy by **stacking** multiple networks in a sequence, where each subsequent network corrects the remaining errors of the previous one using image warping.
+	- **PWC-Net:** 
+		- Comnines deep learning with classical principles by explicitly building the network architecture around **P**yramids, **W**arping layers, and **C**ost volumes.
+	- **RAFT:** 
+		- Uses a [[Recurrent Neural Networks|RNN]] instead of stacking, iteratively refining the flow field using a 4D correlation volume.
+	- **Unsupervised Learning in Deep Learning for Optical Flow:** 
+		- Trains networks without ground truth labels by using the classical "brightness constancy" and "smoothness" energy formulas as the training loss function.
+	- **FlowNetH:** 
+		- Handles uncertainty by producing **multiple hypotheses** (diverse flow predictions) and locally selecting the best one, rather than just outputting a single mean prediction.*

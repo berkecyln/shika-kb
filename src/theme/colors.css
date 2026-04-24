@@ -1,0 +1,39 @@
+/* Edit values here to retheme. Format: R G B (no commas). */
+
+:root {
+  --color-bg-base:     15 17 23;
+  --color-bg-surface:  22 24 32;
+  --color-bg-elevated: 30 33 44;
+  --color-border:      42 46 62;
+
+  --color-text-primary:   220 222 228;
+  --color-text-secondary: 140 146 162;
+  --color-text-muted:     88  94  112;
+
+  --color-accent:        196 122 58;
+  --color-accent-hover:  180 106 44;
+  --color-accent-subtle: 38 26 14;
+
+  --color-course-adl:    100 112 178;
+  --color-course-automl: 178 148 72;
+  --color-course-cv:     72  150 112;
+  --color-course-dl:     72  126 188;
+  --color-course-ai:     120 104 172;
+  --color-course-ml:     178 88  122;
+  --color-course-rl:     196 122 58;
+}
+
+/*
+.light {
+  --color-bg-base:     250 249 247;
+  --color-bg-surface:  244 242 238;
+  --color-bg-elevated: 234 231 226;
+  --color-border:      210 206 198;
+  --color-text-primary:   28  26  22;
+  --color-text-secondary: 90  85  76;
+  --color-text-muted:     152 146 136;
+  --color-accent:        176 102 38;
+  --color-accent-hover:  156 86  26;
+  --color-accent-subtle: 252 242 230;
+}
+*/

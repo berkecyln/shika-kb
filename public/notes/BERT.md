@@ -1,0 +1,58 @@
+#AdvancedDeepLearning
+## Definition:
+- **BERT (Bidirectional Encoder Representations from Transformers)** is an encoder-based [[Transformers|transformer]] model developed by Google AI in 2018.
+- Designed mainly for transfer learning: pre-train once, fine-tune on many tasks.
+- Pre-trained with **two self-supervised objectives**:
+	- **Masked Language Modeling (MLM)**: Predict missing words in a sentence.
+	- **Next Sentence Prediction (NSP)**: Predict if two sentences logically follow each other.
+- **No human-labeled data** is needed during pretraining.
+	- Enables training on huge, unlabelled text corpora like Wikipedia and BooksCorpus.
+- **Goal**: Learn deep, bidirectional representations of language.
+- **Best Suited For**: Text classification
+## Architecture:
+- Based on the Transformer Encoder stack, without using the decoder part.
+- **Input Representation**:
+	- **Token Embeddings**: WordPiece tokens (subwords) converted into dense vectors.
+		- **Tokens = small pieces of words** (sometimes full words, sometimes pieces).
+		- WordPiece splits rare words into smaller common pieces.
+		- Example:
+			- Unknown word: `"unhappiness"`
+			- WordPiece tokens: `"un"`, `"##happiness"`
+		- This helps BERT handle new/rare words more flexibly without needing a giant vocabulary.
+	- **Segment Embeddings**: Distinguish between sentence A and sentence B in paired tasks.
+	- **Position Embeddings**: Add information about token order (since transformer permutation invariant).
+	-  **Special Tokens**:
+	    - `[CLS]`: Added at the start of every input; used for classification tasks.
+		- `[SEP]`: Marks separation between sentences A and B.
+	- ![[bert-embedings.png]]
+- **Pre-training Objectives**:
+	- **Masked Language Modeling (MLM)**:
+		- 15% of tokens are randomly selected and replaced with `[MASK]` or random tokens.
+		- Model predicts the original token based on the surrounding context.
+		- Teaches **deep context understanding** (left and right simultaneously).
+		- ![[mlm.png]]
+	- **Next Sentence Prediction (NSP)**:
+		- Dataset 1 (50% of the time), Sentence B is the true next sentence of Sentence A.
+		- Dataset 2 (50% of the time), Sentence B is a random sentence from the corpus.
+		- Model predicts if Sentence B logically follows Sentence A.
+		- Helps in tasks requiring understanding of **sentence relationships**.
+		- ![[nsp.png]]
+## Advancements:
+- **Efficiency and Size Reduction**:
+	- **DistilBERT**:
+		- Smaller, faster version of BERT using knowledge distillation.
+		- Retains 97% of BERT’s performance with 40% fewer parameters.
+	- **ALBERT**:
+		- "A Lite BERT" that reduces model size by:
+			- Sharing parameters across layers.
+			- Factorizing the large embedding matrices.
+		- Leads to lower memory usage and faster training.
+- **Improvements in Attention Mechanisms**:
+	- **DeBERTa (Decoding-enhanced BERT with Disentangled Attention)**:
+		- Separates content and position information in attention layers.
+		- Improves understanding of word meaning and order independently.
+	- **Longformer**:
+		- Designed for long documents.
+		- Combines local windowed attention (nearby tokens) with global attention (important tokens) to handle long sequences efficiently.
+		- Reduces quadratic attention cost to linear, making it scalable.
+

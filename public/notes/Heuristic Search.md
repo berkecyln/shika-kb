@@ -1,0 +1,122 @@
+#ArtificialIntelligence 
+## Definition
+- Heuristic search algorithms are strategies used for problem-solving and decision-making, which employ heuristics to find solutions more efficiently than classical methods like uninformed search algorithms. 
+- Heuristics are estimates that guide the search process towards a goal more quickly.
+## Types
+### Greedy Best-First Search:
+- **Definition**:
+	- We use h(n) to rank the nodes in the frontier.
+	- Always expand first the node with lowest h-value (the node that appears to be closest to the goal) on the grounds that this is likely to lead to a solution quickly.
+	- We are greedily trying to achieve a low cost solution.
+	- However, this method ignores the cost of getting to n, so it can lead astray exploring.
+		- **Astray exploring** refers to the behavior where the algorithm pursues nodes that appear promising according to the heuristic h(n), but actually lead away from the goal, causing wasted exploration and inefficiency.
+- **Completeness**: 
+	- No, it is not guaranteed to find a solution even if one exists.
+- **Optimality**:
+	- No, does not guarantee the least-cost path.
+- **When is appropriate?**
+	- When the heuristic reliably indicates the direction of the goal and you need a fast solution.
+- **When is inappropriate?**
+	- In problems where the heuristic may lead to exploring a large number of unnecessary paths.
+### A* Search:
+- **Definition**:
+	- A* Search is an informed search algorithm that avoids expanding paths that are already expensive by combining the cost to reach the node and a heuristic estimate from the node to the goal.
+	- $f(n) = g(n) + h(n)$
+		- $g(n)$ is the cost of the path to node n.
+		- $h(n)$ is the heuristic estimate of the cost of getting to a goal node from n.
+		- $f(n)$ value is an estimate of the cost of getting to the goal via this node (path).
+	- Always expand the node with the lowest f-value on the frontier.
+- **Admissibility**:
+	- An admissible heuristic never overestimates the cost to reach the goal, 
+	- i.e., $h(n) \leq h^*(n)$, where $h^*(n)$ is the true cost to reach the goal from n.
+	- $h(g) = 0$ for any goal node g.
+	- If h is admissible, A* will find an optimal path when it chooses to expand a goal node.
+	- Not every admissible heuristic mean it is monotonic.
+- **Monotonicity**:
+	- A heuristic is consistent if it satisfies the triangle inequality: 
+		- $h(n1) \leq c(n1 \rightarrow n2) + h(n2)$ for all nodes $n1$ and $n2$.
+	- Consistency means the estimated cost never drops too much between steps, keeping estimates realistic and safe.
+	- In a consistent heuristic, f-values ($f(n)$) never decrease along any path from root to goal.
+	- If a node $n2$ is expanded after $n1$, then $f(n1) \leq f(n2)$, meaning nodes are expanded in order of non-decreasing f-values.
+	- With a consistent heuristic, the first time a node is expanded, the minimum-cost path to that node has already been found.
+	- Consistency guarantees admissibility (a consistent heuristic is always admissible), but not all admissible heuristics are consistent.
+	- Consistency ensures that A* search remains optimal and does not need to re-expand nodes.
+- **Completeness**: 
+	- Yes, if branching factor is finite and cost of every step exceeds some small positive constant.
+- **Optimality**:
+	- Yes, if the heuristic is **admissible**.
+- **When is A* appropriate?**
+	- In scenarios where an optimal solution is necessary and the heuristic is accurate and admissible.
+- **When is A* inappropriate?**
+	- In cases with a very high branching factor or when memory is a significant constraint, as A* can consume substantial memory.
+### Iterative Deepening A* (IDA*):
+- **Definition**:
+	- IDA* combines the depth-first search's space efficiency and A*'s optimality. 
+	- It iteratively deepens the search while using a cost threshold, initially set to the heuristic estimate of the start node, and increases it based on the smallest cost of all values that exceeded the previous threshold.
+- **Time Complexity**: 
+	- Variable; can be high but avoids the exponential space complexity of A*. 
+	- It's often efficient when the search space is large and the solution depth is unknown.
+- **Space Complexity**: 
+	- Linear, similar to DFS. 
+	- It only stores a single path from the root to a leaf node along with unexplored siblings.
+- **Completeness**: 
+	- Yes, if the branching factor is finite and the step costs are above some small threshold.
+- **Optimality**:
+	- Yes, if the heuristic is admissible.
+- **When is IDA* appropriate?**
+	- In large search spaces where the depth of the solution is not known.
+	- When space complexity is a concern.
+- **When is IDA* inappropriate?**
+	- When the heuristic is not very accurate or when solutions are deep.
+		- It can lead to a high time complexity.
+### Weighted A* (wA*):
+- **Definition**:
+	- Weighted A* is a variant of A* where heuristic estimate is multiplied by a weight factor w (> 1). 
+		- f(n) = g(n) + w\*h(n) 
+	- It trades off optimality for speed, allowing the algorithm to explore fewer nodes by accepting solutions that are less than optimal.
+- **Time Complexity**: 
+	- Typically lower than standard A* due to the reduced number of nodes expanded.
+	- Dependent on the weight factor and the heuristic.
+- **Space Complexity**: 
+	- Generally lower than A* for the same reasons as the time complexity. 
+- **Completeness**: 
+	- Yes, under the same conditions as A*.
+- **Optimality**:
+	- No, wA* does not guarantee an optimal solution due to the weighted heuristic.
+	- Even h(n) is admissible multiplying it with weight might broke admissibility.
+- **When is wA* appropriate?**
+	- In scenarios where a quick, reasonably good solution is preferred over an optimal solution.
+	- Useful when dealing with very large search spaces where finding an optimal solution is computationally impractical.
+- **When is wA* inappropriate?**
+	- In cases where finding the optimal solution is critical.
+	- If the heuristic is not reliable, as the weighting could exacerbate the inaccuracies.
+### Anytime Repairing A* (ARA*):
+- **Definition**:
+	- ARA* is an algorithm designed to provide solutions to pathfinding and graph traversal problems more quickly than A*. 
+	- It initially uses a heuristic that underestimates costs to find a suboptimal solution rapidly. 
+	- It then iteratively improves this solution by reducing the heuristic's "inflation factor," bringing the heuristic closer to being admissible, and thereby refining the solution towards optimality.
+- **Properties**:
+	- **Initial Suboptimal Solution**: 
+		- Starts with  heuristic that's inflated, thus quickly finds feasible but suboptimal solution.
+	- **Iterative Improvement**: 
+		- Gradually improves the solution by reducing the inflation factor of the heuristic.
+	- **Anytime Algorithm**: 
+		- Can return a valid solution even if it's interrupted before completing.
+	- **Balance between Optimality and Speed**: 
+		- Initially focuses more on speed than optimality, gradually shifting balance as time allows.
+	- ARA* might be memory intensive.
+- **Time Complexity**: 
+	- Typically faster than A* for initial solution. (no optimality guaranteed)
+	-  Total time to reach an optimal solution can be comparable to A*.
+- **Space Complexity**: 
+	- Similar to A*, can be high as it stores all explored nodes.
+- **Completeness**: 
+	- Yes, it is complete as it will eventually explore all necessary nodes.
+- **Optimality**:
+	- Finds optimal solution if algorithm is allowed to run to completion and heuristic is admissible.
+- **When is ARA* appropriate?**
+	- When solution is needed quickly, but there's also a benefit to improving the solution over time.
+	- In dynamic scenarios where conditions may change and quick decision-making is crucial.
+- **When is ARA* inappropriate?**
+	- When only the optimal solution is acceptable and must be found as quickly as possible, without interim suboptimal solutions.
+	- In environments where memory usage is a critical constraint, as ARA* can be memory-intensive.

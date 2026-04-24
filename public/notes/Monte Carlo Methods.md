@@ -1,0 +1,31 @@
+#ReinforcementLearning 
+## Definition
+- Monte Carlo (MC) methods are a class of [[Reinforcement Learning]] techniques that learn from experience by repeatedly sampling episodes of interaction. 
+- Unlike dynamic programming, MC methods are **model-free**.
+	- No knowledge required about [[Markov Decision Problem|MDP]] dynamics
+-  To see difference between MC and [[Temporal Difference Learning]] see: [[TD vs MC]]
+- MC learns from complete episodes (no bootstrapping), based on the averaging sample returns.
+	- This makes the MC usable in real life scenarios efficiently since:
+	- Monte Carlo methods only require sampling from the environment
+		- They don’t need transition probabilities or reward functions.
+	- With enough samples, the average of sample returns converges to the true expected return. 
+	- MC handles random variations in returns by relying on the law of large numbers.
+- MC try to estimate and optimize the value function of an unknown MDP.
+	- Estimate = [[Monte Carlo Prediction]]
+	- Optimize = [[Monte Carlo Control]]
+## Advantages  and Dis advantages:
+- **Advantages:**
+	- **Model-Free**: No need for transition probabilities or rewards; works with sampled episodes.
+	- **Simple**: Easy to implement and understand.
+	- **Handles Stochasticity**: Works well in random environments by averaging returns.
+	- **Effective for Episodic Tasks**: Ideal for tasks with clear start and end points.
+	- **No Bootstrapping**: Relies on actual returns, avoiding approximation of future rewards.
+	- **Focus on Visited States**: Estimates values only for states encountered during episodes.
+- **Disadvantages:**
+	- **Requires Episodes**: Needs complete episodes; unsuitable for continuous tasks.
+	- **High Variance**: Noisy return estimates slow convergence.
+	- **Exploration-Dependent**: Needs sufficient exploration for accurate value estimates.
+		- To ensure exploration we can use [[Off-Policy Learning]]
+	- **Delayed Updates**: Updates occur only at the end of episodes.
+	- **Rare States Issue**: Poor estimates for states visited infrequently.
+	- **Full Trajectories Needed**: Cannot work with partial or real-time data.

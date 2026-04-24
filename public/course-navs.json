@@ -1,0 +1,1411 @@
+{
+  "adl": [
+    {
+      "title": "Lecture 1",
+      "notes": [
+        {
+          "slug": "Deep Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Neural Networks",
+          "comment": ""
+        },
+        {
+          "slug": "Convolutional Neural Networks",
+          "comment": ""
+        },
+        {
+          "slug": "Recurrent Neural Networks",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 2",
+      "notes": [
+        {
+          "slug": "Convolution",
+          "comment": ""
+        },
+        {
+          "slug": "3D Voxel Convolutions",
+          "comment": ""
+        },
+        {
+          "slug": "Hierarchical 3D Voxel Convolutions",
+          "comment": ""
+        },
+        {
+          "slug": "Sparse Convolutions",
+          "comment": ""
+        },
+        {
+          "slug": "Point-based Convolutions",
+          "comment": ""
+        },
+        {
+          "slug": "Projection-based Convolutions",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 3",
+      "notes": [
+        {
+          "slug": "Transformers",
+          "comment": ""
+        },
+        {
+          "slug": "Attention",
+          "comment": ""
+        },
+        {
+          "slug": "Self-Attention",
+          "comment": ""
+        },
+        {
+          "slug": "BERT",
+          "comment": ""
+        },
+        {
+          "slug": "GPT",
+          "comment": ""
+        },
+        {
+          "slug": "T5",
+          "comment": ""
+        },
+        {
+          "slug": "Advanced Transformer Variants",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 4",
+      "notes": [
+        {
+          "slug": "Vision Transformers",
+          "comment": ""
+        },
+        {
+          "slug": "iGPT",
+          "comment": ""
+        },
+        {
+          "slug": "ViT",
+          "comment": ""
+        },
+        {
+          "slug": "Swin Transformer",
+          "comment": ""
+        },
+        {
+          "slug": "DETR",
+          "comment": ""
+        },
+        {
+          "slug": "TrackFormer",
+          "comment": ""
+        },
+        {
+          "slug": "Point Transformer",
+          "comment": ""
+        },
+        {
+          "slug": "Adapting ViT to Video",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 5",
+      "notes": [
+        {
+          "slug": "Graph Neural Networks (GNNs)",
+          "comment": ""
+        },
+        {
+          "slug": "Graph Convolutional Networks (GCN)",
+          "comment": ""
+        },
+        {
+          "slug": "Graph Attention Networks (GATs)",
+          "comment": ""
+        },
+        {
+          "slug": "Message Passing Neural Networks (MPNN)",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 6",
+      "notes": [
+        {
+          "slug": "Similarity Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Metric Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Contrastive Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Sample Mining",
+          "comment": ""
+        },
+        {
+          "slug": "Supervised Embedding Losses",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 7",
+      "notes": [
+        {
+          "slug": "Multimodal Deep Learning",
+          "comment": ""
+        },
+        {
+          "slug": "MultiModel Fusion",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 8",
+      "notes": [
+        {
+          "slug": "Self-Supervised Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Self-Distillation",
+          "comment": ""
+        },
+        {
+          "slug": "Foundation Models",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 9",
+      "notes": [
+        {
+          "slug": "Transfer Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Domain Adaptation",
+          "comment": ""
+        },
+        {
+          "slug": "Continual Learning",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 10",
+      "notes": [
+        {
+          "slug": "Generative Models",
+          "comment": ""
+        },
+        {
+          "slug": "Score Matching",
+          "comment": ""
+        }
+      ]
+    }
+  ],
+  "automl": [
+    {
+      "title": "Lecture 1",
+      "notes": [
+        {
+          "slug": "Hyperparameter Optimization (HPO)",
+          "comment": ""
+        },
+        {
+          "slug": "Evolutionary Algorithms (EAs)",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 2",
+      "notes": [
+        {
+          "slug": "Bayesian Optimization",
+          "comment": ""
+        },
+        {
+          "slug": "Acquisition Function",
+          "comment": ""
+        },
+        {
+          "slug": "Surrogate Model",
+          "comment": ""
+        },
+        {
+          "slug": "Tree of Parzen Estimators (TPE)",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 3",
+      "notes": [
+        {
+          "slug": "Meta-Learning for HPO",
+          "comment": ""
+        },
+        {
+          "slug": "Multi-Fidelity Optimization",
+          "comment": ""
+        },
+        {
+          "slug": "Predicting Learning Curves",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 4",
+      "notes": [
+        {
+          "slug": "Multi-criteria Optimization",
+          "comment": ""
+        },
+        {
+          "slug": "Multi-criteria Optimization in BO",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 5",
+      "notes": [
+        {
+          "slug": "Neural Architecture Search (NAS)",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 6",
+      "notes": [
+        {
+          "slug": "Dynamic Algorithm Configuration (DAC)",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 7",
+      "notes": [
+        {
+          "slug": "Algorithm Selection",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 8",
+      "notes": [
+        {
+          "slug": "Interpretability of AutoML",
+          "comment": ""
+        }
+      ]
+    }
+  ],
+  "cv": [
+    {
+      "title": "Lecture1",
+      "notes": [
+        {
+          "slug": "Computer Vision",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture2",
+      "notes": [
+        {
+          "slug": "Diffusion Filter",
+          "comment": ""
+        },
+        {
+          "slug": "Variational Methods",
+          "comment": ""
+        },
+        {
+          "slug": "TV Minimization",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture3",
+      "notes": [
+        {
+          "slug": "Spectral Clustering",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture4",
+      "notes": [
+        {
+          "slug": "Deep Learning",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture5",
+      "notes": [
+        {
+          "slug": "Object Detection",
+          "comment": ""
+        },
+        {
+          "slug": "Semantic Segmentation",
+          "comment": ""
+        },
+        {
+          "slug": "Instance Segmentation",
+          "comment": ""
+        },
+        {
+          "slug": "Panoptic Segmentation",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture6",
+      "notes": [
+        {
+          "slug": "Optical Flow",
+          "comment": ""
+        },
+        {
+          "slug": "Horn-Schunck Model",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture7",
+      "notes": [
+        {
+          "slug": "Optical Flow#Combinatorial Methods",
+          "comment": ""
+        },
+        {
+          "slug": "Optical Flow#Variational + Combinatorial Methods",
+          "comment": ""
+        },
+        {
+          "slug": "Optical Flow with Deep Learning",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture8",
+      "notes": [
+        {
+          "slug": "Video Segmentation",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture9",
+      "notes": [
+        {
+          "slug": "Camera Calibration",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture10",
+      "notes": [
+        {
+          "slug": "Stereo Reconstruction",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture11",
+      "notes": [
+        {
+          "slug": "Disparity Estimation",
+          "comment": ""
+        },
+        {
+          "slug": "Scene Flow",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture12",
+      "notes": [
+        {
+          "slug": "Structure from Motion",
+          "comment": ""
+        },
+        {
+          "slug": "Bundle Adjustment",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture13",
+      "notes": [
+        {
+          "slug": "3D Vision with Deep Learning",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture14",
+      "notes": [
+        {
+          "slug": "Image Generation",
+          "comment": ""
+        },
+        {
+          "slug": "Generative Adversarial Networks (GANs)#Style GAN",
+          "comment": ""
+        },
+        {
+          "slug": "Diffusion Models#Stable Diffusion",
+          "comment": ""
+        },
+        {
+          "slug": "Generative Models#Autoregressive Models",
+          "comment": ""
+        },
+        {
+          "slug": "Transfer Learning#^50c4d0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture15",
+      "notes": [
+        {
+          "slug": "Semi-Supervised Learning",
+          "comment": ""
+        },
+        {
+          "slug": "World Models",
+          "comment": ""
+        },
+        {
+          "slug": "Multimodal Deep Learning#^c4139d",
+          "comment": ""
+        },
+        {
+          "slug": "Semantic Segmentation#^80e87c",
+          "comment": ""
+        },
+        {
+          "slug": "Domain Adaptation#Domain Randomization",
+          "comment": ""
+        }
+      ]
+    }
+  ],
+  "dl": [
+    {
+      "title": "Lecture1",
+      "notes": [
+        {
+          "slug": "Representation Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Shallow Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Deep Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Neural Networks",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture2",
+      "notes": [
+        {
+          "slug": "Logistic Regression",
+          "comment": ""
+        },
+        {
+          "slug": "Cross Entropy",
+          "comment": ", [[KL Divergence]], [[Maximum Likelihood]]"
+        },
+        {
+          "slug": "The Perceptron",
+          "comment": ""
+        },
+        {
+          "slug": "Multi-Layer Perceptrons (MLPs)",
+          "comment": ""
+        },
+        {
+          "slug": "Activation Function",
+          "comment": ""
+        },
+        {
+          "slug": "Cost Function",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture3",
+      "notes": [
+        {
+          "slug": "Forward Propagation",
+          "comment": ""
+        },
+        {
+          "slug": "Backward Propagation",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture4",
+      "notes": [
+        {
+          "slug": "Gradient Descent",
+          "comment": ""
+        },
+        {
+          "slug": "Ill-Conditioning",
+          "comment": ""
+        },
+        {
+          "slug": "Momentum",
+          "comment": ""
+        },
+        {
+          "slug": "PreConditioning",
+          "comment": ""
+        },
+        {
+          "slug": "Stochastic Gradient Descent (SGD)",
+          "comment": ""
+        },
+        {
+          "slug": "Learning Rate Schedules",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture5",
+      "notes": [
+        {
+          "slug": "Regularization",
+          "comment": ""
+        },
+        {
+          "slug": "Early Stopping",
+          "comment": ""
+        },
+        {
+          "slug": "Shrinkage Methods",
+          "comment": ""
+        },
+        {
+          "slug": "Data Augmentation",
+          "comment": ""
+        },
+        {
+          "slug": "Ensemble Methods",
+          "comment": ""
+        },
+        {
+          "slug": "Parameter Sharing & Tying",
+          "comment": ""
+        },
+        {
+          "slug": "Multitask Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Transfer Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Dropout",
+          "comment": ""
+        },
+        {
+          "slug": "Adversarial Training",
+          "comment": ""
+        },
+        {
+          "slug": "Regularization Cocktails",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture6",
+      "notes": [
+        {
+          "slug": "Convolutional Neural Networks",
+          "comment": ""
+        },
+        {
+          "slug": "Convolution",
+          "comment": ""
+        },
+        {
+          "slug": "3D Convolution",
+          "comment": ""
+        },
+        {
+          "slug": "1x1 Convolution",
+          "comment": ""
+        },
+        {
+          "slug": "Transposed Convolution",
+          "comment": ""
+        },
+        {
+          "slug": "Dilated Convolution",
+          "comment": ""
+        },
+        {
+          "slug": "Grouped Convolution",
+          "comment": ""
+        },
+        {
+          "slug": "Spatially Separable Convolution",
+          "comment": ""
+        },
+        {
+          "slug": "Depthwise Separable Convolutions",
+          "comment": ""
+        },
+        {
+          "slug": "Pooling",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture7",
+      "notes": [
+        {
+          "slug": "Recurrent Neural Networks",
+          "comment": ""
+        },
+        {
+          "slug": "Backpropagation Through Time (BPTT)",
+          "comment": ""
+        },
+        {
+          "slug": "Teacher Forcing",
+          "comment": ""
+        },
+        {
+          "slug": "Many to One RNNs",
+          "comment": ""
+        },
+        {
+          "slug": "One to Many RNNs",
+          "comment": ""
+        },
+        {
+          "slug": "Many to Many RNNs",
+          "comment": ""
+        },
+        {
+          "slug": "Bidirectional RNNs",
+          "comment": ""
+        },
+        {
+          "slug": "Encoder Decoder",
+          "comment": ""
+        },
+        {
+          "slug": "Backpropagation for RNNs",
+          "comment": ""
+        },
+        {
+          "slug": "LSTM",
+          "comment": ""
+        },
+        {
+          "slug": "GRUs",
+          "comment": ""
+        },
+        {
+          "slug": "Echo State Networks",
+          "comment": ""
+        },
+        {
+          "slug": "Neural Turing Machines",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture8",
+      "notes": [
+        {
+          "slug": "Attention",
+          "comment": ""
+        },
+        {
+          "slug": "RNNs with Attention",
+          "comment": ""
+        },
+        {
+          "slug": "Transformers",
+          "comment": ""
+        },
+        {
+          "slug": "Self-Attention",
+          "comment": ""
+        },
+        {
+          "slug": "GPT",
+          "comment": "(not included to exam)"
+        }
+      ]
+    },
+    {
+      "title": "Lecture9",
+      "notes": [
+        {
+          "slug": "Normalization Layers",
+          "comment": ""
+        },
+        {
+          "slug": "Transfer Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Self-Supervised Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Contrastive Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Meta Learning",
+          "comment": ""
+        },
+        {
+          "slug": "General Methodology",
+          "comment": ""
+        },
+        {
+          "slug": "Parameter Initialization",
+          "comment": ""
+        },
+        {
+          "slug": "Convolutional Neural Networks#Architectures",
+          "comment": ""
+        },
+        {
+          "slug": "Object Detection",
+          "comment": ""
+        },
+        {
+          "slug": "Semantic Segmentation",
+          "comment": ""
+        },
+        {
+          "slug": "Instance Segmentation",
+          "comment": ""
+        },
+        {
+          "slug": "Panoptic Segmentation",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture10",
+      "notes": [
+        {
+          "slug": "Autoencoders",
+          "comment": ""
+        },
+        {
+          "slug": "Generative Models",
+          "comment": ""
+        },
+        {
+          "slug": "Variational Autoencoders (VAEs)",
+          "comment": ""
+        },
+        {
+          "slug": "Generative Adversarial Networks (GANs)",
+          "comment": ""
+        },
+        {
+          "slug": "Diffusion Models",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture11",
+      "notes": [
+        {
+          "slug": "Uncertainty in Deep Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Bayesian Neural Networks (BNNs)",
+          "comment": ""
+        },
+        {
+          "slug": "Variational Inference",
+          "comment": ""
+        },
+        {
+          "slug": "Markov Chain Monte Carlo (MCMC)",
+          "comment": ""
+        },
+        {
+          "slug": "Prior-Fitted Networks (PFNs)",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture12",
+      "notes": [
+        {
+          "slug": "Hyperparameter Optimization (HPO)",
+          "comment": ""
+        },
+        {
+          "slug": "Black-box Search",
+          "comment": ""
+        },
+        {
+          "slug": "Neural Architecture Search (NAS)",
+          "comment": ""
+        }
+      ]
+    }
+  ],
+  "ai": [
+    {
+      "title": "Lecture 1",
+      "notes": [
+        {
+          "slug": "Agents",
+          "comment": ""
+        },
+        {
+          "slug": "Environments",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 2",
+      "notes": [
+        {
+          "slug": "Uninformed Search",
+          "comment": ""
+        },
+        {
+          "slug": "Constraint Satisfaction Problems (CSPs)",
+          "comment": ""
+        },
+        {
+          "slug": "Backtracking Search",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 3",
+      "notes": [
+        {
+          "slug": "Heuristic Search",
+          "comment": ""
+        },
+        {
+          "slug": "Local Search",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 4",
+      "notes": [
+        {
+          "slug": "Game Tree Search",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 5",
+      "notes": [
+        {
+          "slug": "Propositional Logic",
+          "comment": ""
+        },
+        {
+          "slug": "Logical Entailment",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 6",
+      "notes": [
+        {
+          "slug": "SAT Solving",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 7",
+      "notes": [
+        {
+          "slug": "First Order Predicate Logic",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 8",
+      "notes": [
+        {
+          "slug": "Planning",
+          "comment": ""
+        },
+        {
+          "slug": "STRIPS",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 9",
+      "notes": [
+        {
+          "slug": "Uncertainty in AI",
+          "comment": ""
+        },
+        {
+          "slug": "Bayesian Networks",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 10",
+      "notes": [
+        {
+          "slug": "Uncertainty in AI",
+          "comment": ""
+        },
+        {
+          "slug": "Policy Iteration",
+          "comment": ""
+        },
+        {
+          "slug": "Value Iteration",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture 11",
+      "notes": [
+        {
+          "slug": "Machine Learning",
+          "comment": ""
+        }
+      ]
+    }
+  ],
+  "ml": [
+    {
+      "title": "Lecture1",
+      "notes": [
+        {
+          "slug": "Machine Learning",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture2",
+      "notes": [
+        {
+          "slug": "Linear Regression",
+          "comment": ""
+        },
+        {
+          "slug": "Logistic Regression",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture3",
+      "notes": [
+        {
+          "slug": "Overfitting",
+          "comment": ""
+        },
+        {
+          "slug": "Underfitting",
+          "comment": ""
+        },
+        {
+          "slug": "Regularization",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture4",
+      "notes": [
+        {
+          "slug": "Support Vector Machines",
+          "comment": ""
+        },
+        {
+          "slug": "Dual Prediction Model",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture5",
+      "notes": [
+        {
+          "slug": "Decision Trees",
+          "comment": ""
+        },
+        {
+          "slug": "Entropy",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture6",
+      "notes": [
+        {
+          "slug": "Neural Networks",
+          "comment": ""
+        },
+        {
+          "slug": "Multi-Layer Perceptrons (MLPs)",
+          "comment": ""
+        },
+        {
+          "slug": "Forward Propagation",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture7",
+      "notes": [
+        {
+          "slug": "Backward Propagation",
+          "comment": ""
+        },
+        {
+          "slug": "Convolutional Neural Networks",
+          "comment": ""
+        },
+        {
+          "slug": "Convolution",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture8",
+      "notes": [
+        {
+          "slug": "Ensemble Methods",
+          "comment": ""
+        },
+        {
+          "slug": "Boosting",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture9",
+      "notes": [
+        {
+          "slug": "Gradient Boosted Decision Trees",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture10",
+      "notes": [
+        {
+          "slug": "Hyperparameter Optimization (HPO)",
+          "comment": ""
+        },
+        {
+          "slug": "Black-box Search",
+          "comment": ""
+        },
+        {
+          "slug": "Bayesian Optimization",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture11",
+      "notes": [
+        {
+          "slug": "Overfitting",
+          "comment": "+ [[Regularization]] (as preventing way of overfitting)"
+        }
+      ]
+    },
+    {
+      "title": "Lecture12",
+      "notes": [
+        {
+          "slug": "Error Measures",
+          "comment": ""
+        }
+      ]
+    }
+  ],
+  "rl": [
+    {
+      "title": "Lecture1",
+      "notes": [
+        {
+          "slug": "Reinforcement Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Markov Decision Problem",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture2",
+      "notes": [
+        {
+          "slug": "Multi-armed Bandits",
+          "comment": ""
+        },
+        {
+          "slug": "Bellman Equation",
+          "comment": ""
+        },
+        {
+          "slug": "Epsilon-Greedy",
+          "comment": ""
+        },
+        {
+          "slug": "Softmax",
+          "comment": ""
+        },
+        {
+          "slug": "Upper Confidence Bound (UCB)",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture3",
+      "notes": [
+        {
+          "slug": "Policy Iteration",
+          "comment": ""
+        },
+        {
+          "slug": "Value Iteration",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture4",
+      "notes": [
+        {
+          "slug": "Monte Carlo Methods",
+          "comment": ""
+        },
+        {
+          "slug": "Monte Carlo Prediction",
+          "comment": ""
+        },
+        {
+          "slug": "Monte Carlo Control",
+          "comment": ""
+        },
+        {
+          "slug": "Off-Policy Learning",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture5",
+      "notes": [
+        {
+          "slug": "Temporal Difference Learning",
+          "comment": ""
+        },
+        {
+          "slug": "TD Prediction",
+          "comment": ""
+        },
+        {
+          "slug": "TD Control",
+          "comment": ""
+        },
+        {
+          "slug": "SARSA",
+          "comment": ""
+        },
+        {
+          "slug": "Q-Learning",
+          "comment": ""
+        },
+        {
+          "slug": "Double Q-Learning",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture6",
+      "notes": [
+        {
+          "slug": "Dyna",
+          "comment": ""
+        },
+        {
+          "slug": "Prioritized Sweeping",
+          "comment": ""
+        },
+        {
+          "slug": "Monte Carlo Tree Search",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture7",
+      "notes": [
+        {
+          "slug": "Function Approximation",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture8",
+      "notes": [
+        {
+          "slug": "Deep Q-Networks (DQN)",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture9",
+      "notes": [
+        {
+          "slug": "n-Step Bootstrapping",
+          "comment": ""
+        },
+        {
+          "slug": "λ-Return",
+          "comment": ""
+        },
+        {
+          "slug": "Eligibility Traces",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture10",
+      "notes": [
+        {
+          "slug": "Policy Gradient Methods",
+          "comment": ""
+        },
+        {
+          "slug": "Actor-Critic Methods",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Lecture11",
+      "notes": [
+        {
+          "slug": "Deep Deterministic Policy Gradient (DDPG)",
+          "comment": ""
+        },
+        {
+          "slug": "TD3",
+          "comment": ""
+        },
+        {
+          "slug": "Soft Actor-Critic (SAC)",
+          "comment": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+#AutoML 
+## Definition
+- Meta-learning uses experience from previous tasks to speed up learning on new tasks.
+- In [[Hyperparameter Optimization (HPO)|HPO]], meta-learning means using results from previous HPO runs on other tasks to start the search with better initial configurations.
+    - This guides the search toward promising regions and avoids wasting time on bad configurations and makes the [[Black-box Search]] process faster and more efficient.
+- **Why do we need meta-learning in black-box HPO?**
+    - In practice, models often need to be retrained due to changing tasks or data.
+    - Since hyperparams tend to be stable across similar tasks, we can reuse past HPO experience.
+    - This motivates using meta-learning to speed up black-box HPO.
+- **Meta-features**:
+    - To apply meta-learning, we often describe tasks/datasets using **meta-features** - simple summaries of the data.
+    - Each task can be represented as a **vector of meta-features**.
+    - By comparing meta-feature vectors (e.g., using similarity measures like Euclidean distance), we can transfer knowledge from similar tasks to new tasks.
+- **Types of meta-features**:
+    - **Simple**: Number of features, classes, examples.
+    - **Statistical**: Mean, variance, correlation with labels.
+    - **Information-theoretic**: Entropy, mutual information.
+    - **Model-based**: Properties from models trained on the data (e.g., number of leaves in decision trees).
+    - **Landmarking**: Performance of simple, fast ML models on the dataset (powerful but computationally heavier).
+    - **Others**: Clustering scores, time-based measures, distance-based statistics.
+## Approaches
+- **Warmstarting:**
+	- Start HPO from a strong, previously good configuration instead of random guesses.
+	- Learn initialization strategies from meta-data $D_{\text{meta}}$.
+	- A single default may not always perform great - still better than random.
+- **Model-Warmstarting:**
+	- Use predictive models built from past HPO runs.
+	- By running HPO on many datasets, we learn about "good" and "bad" regions of hyperparameter space.
+	- Given $n$ models $\hat{c}_{D_i}$ from tasks $T_{\text{meta}}$.
+		-  $n$ is number of tasks we have done before.
+		- $\hat{c}_{D_i}$ is the **predictive model** (like a surrogate or cost model) built based on the HPO results from the i-th prior task.
+		- $T_\text{meta}$ is The number of tasks we have done before.
+	- Use these models to guide and speed up search.
+- **Task-independent Recommendations:**
+	- **Idea**: learn a sorted list of strong defaults.
+	- **Method**: greedy selection over previous tasks ($T_{\text{meta}}$).
+	- **Results**: surprisingly strong - often beats Bayesian optimization.
+	![[task-independent-recomendations.png]]
+	- **Advantages**:
+	    - Easy to use and share.
+	    - Strong anytime performance.
+	    - Embarrassingly parallel (no dependency between steps).
+	- **Disadvantages**:
+	    - Not adaptive to new tasks.
+- **Joint Model for Bayesian Optimization:**
+	- In normal [[Bayesian Optimization|BO]], we build separate model for each task to predict which hyperparams are good.
+    - But training a new model from scratch for each task is slow and data hungry.
+	-  So in Joint Model BO we train a single deep model across all tasks.
+		- Each task has a separate output layer ("head") for predictions.
+		- Each head models task-specific objective (e.g., Bayesian linear regression).
+		- Learns features that generalize across tasks.
+	![[joinnt-model-for-BO.png]]
+	- Inspired by DNGO (Deep Networks for Global Optimization).
+- **Learning a Black-box Optimization Algorithm from Data:**
+	- Moe "Learning to learn" approach.
+	- Instead of manually designing an optimizer (like Bayesian Optimization or Random Search), we learn the optimizer directly from data.
+		- This model itself becomes the black-box optimizer.
+	- **How?**
+		- Use past HPO meta-data to train a **neural network** $NN_\phi$.
+		- The network learns a mapping: $$NN_\phi: D_{\text{new}} \longmapsto \lambda$$
+			- $D_{\text{new}}$​ = history of past tried configurations and their results on the new task.
+		    - $\lambda$= next hyperparameter configuration to try.
+	- **Techniques**:
+	    - **Gradient descent** on optimizer parameters $\phi$.
+	    - **Reinforcement learning** to learn black-box optimizers without needing differentiability.
+- **Learning Algorithm Parts:**
+	- Instead of learning the full optimizer (which needs a lot of data), only replace parts.
+	- Focus on learning the acquisition function in Bayesian optimization.
+	- Critical because acquisition functions control exploration vs exploitation.
+	- **Methods**:
+	    - Learn $u_\phi(\mu(\lambda), \sigma(\lambda))$ (general across tasks).
+	    - Learn $u_\phi(\mu(\lambda), \sigma(\lambda), \lambda)$ (task-specific).
+	- Keeps the efficiency of Gaussian processes while improving flexibility.

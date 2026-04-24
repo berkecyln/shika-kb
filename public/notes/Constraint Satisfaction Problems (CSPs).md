@@ -1,0 +1,37 @@
+#ArtificialIntelligence 
+## Definition:
+- A Constraint Satisfaction Problem (CSP) is a type of problem characterized by a set of variables, each with a specific domain of values, and a set of constraints that specify allowable combinations of values. 
+- CSPs has three main pars:
+	- a set of **variables** $\{x_1,x_2, \dots, x_n\}$
+	- an associated set of value **domains** $\{dom_1, dom_2, \dots, dom_n\}$
+	- a set of **constraints**. i.e., relations, over the variables
+- The main idea is to exploit the **constraints** to eliminate large portions of search space.
+- The goal is to find an assignment of values to the variables that satisfies all the constraints.
+- Used mainly in [[Backtracking Search]] 
+## Properties:
+- **Variables**:
+    - These are the entities in a CSP that are required to be assigned values. 
+    - In different problems, variables can represent different types of entities .
+	    - e.g., colors in a coloring problem, times in a scheduling problem.
+    - The number and nature of variables define the complexity and type of the CSP.
+    - There are finite number of variables $V_1, V_2, \dots V_n$
+- **Domains**:
+    - A domain is the set of possible values that can be assigned to a variable.
+    - Domains can be:
+	    - Infinite Discrete 
+	    - Finite Discrete 
+	    - Infinite Continuous (like ranges of numbers)
+    - The size and nature of domains affect the difficulty and solution strategies for the CSP.
+    -  $dom[V_1],dom[V_2],\dots,dom[V_n]$
+- **Constraints**:
+    - Constraints are rules that define which combinations of values are valid or invalid. 
+    - They restrict the values that variables can simultaneously take.
+    - Constraints can be:
+	    - Binary (two variables) $\text{Binary Constraint}: ((V1,V2), \ V1+V2<3)$
+		    - Constraint graph can be used to visualize binary constraints
+		    - Nodes = Variables
+		    - Archs (edges) = Constraints
+	    - Unary (one variable) $\text{Unary Constraint}: ((V1), \ V1≠2)$
+	    - Higher-order (more than two variables) $\text{Ternary COnstraint}: ((V1,V2,V4),\ {(a,b,c)})$
+    - They can be explicit (clearly defined) or implicit (derived from problem conditions).
+    - The type, number, and complexity of constraints heavily influence the solvability and solution methods for the CSP.

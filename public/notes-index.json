@@ -1,0 +1,1470 @@
+[
+  {
+    "slug": "1x1 Convolution",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A type of Convolution in Convolutional Neural Networks."
+  },
+  {
+    "slug": "3D Convolution",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A type of Convolution in Convolutional Neural Networks"
+  },
+  {
+    "slug": "3D Vision with Deep Learning",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Most traditional Structure from Motion methods depend on parallax, which is the displacement of an object between two images."
+  },
+  {
+    "slug": "3D Voxel Convolutions",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- 3D Voxel Convolution is an extension of 2D convolution into three spatial dimensions (x, y, z), operating on structured 3D voxel grids instead of 2D"
+  },
+  {
+    "slug": "Acquisition Function",
+    "tags": [
+      "AutoML",
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- The acquisition function  decides where to query next by balancing exploration and exploitation."
+  },
+  {
+    "slug": "Activation Function",
+    "tags": [
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- An activation function is a mathematical function applied to the output of each neuron in a Neural Networks , introducing non-linearity to the model"
+  },
+  {
+    "slug": "Actor-Critic Methods",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Actor-Critic (AC) methods in Reinforcement Learning, combines Policy Gradient Methods (actor) and value-based (critic) approaches to optimize decisi"
+  },
+  {
+    "slug": "Adapting ViT to Video",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- One of the models type of Vision Transformers."
+  },
+  {
+    "slug": "Advanced Transformer Variants",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- The default Transformers architecture struggles with encoding very long sequences into fixed-size representations due to:"
+  },
+  {
+    "slug": "Adversarial Training",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- One of the Regularization methods specific to Deep Learning"
+  },
+  {
+    "slug": "Agents",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Agent is an entity that perceives its Environments through sensors and acts upon that environment using actuators."
+  },
+  {
+    "slug": "Algorithm Selection",
+    "tags": [
+      "AutoML"
+    ],
+    "preview": "- What is algorithm selection?"
+  },
+  {
+    "slug": "Attention",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Attention mechanism in Neural Networks dynamically focuses on specific parts of the input for more accurate predictions."
+  },
+  {
+    "slug": "Autoencoders",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- An autoencoder is a type of Neural Networks designed to:"
+  },
+  {
+    "slug": "BERT",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- BERT (Bidirectional Encoder Representations from Transformers) is an encoder-based Transformers model developed by Google AI in 2018."
+  },
+  {
+    "slug": "Backpropagation Through Time (BPTT)",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- BPTT is an extension of the standard Backward Propagation algorithm, adapted to train Recurrent Neural Networks."
+  },
+  {
+    "slug": "Backpropagation for RNNs",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Backpropagation in Recurrent Neural Networks is based on Backpropagation Through Time (BPTT)"
+  },
+  {
+    "slug": "Backtracking Search",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Backtracking Search is a recursive, Uninformed Search#Depth First Search (DFS) used for finding solutions to problems that involve constraints."
+  },
+  {
+    "slug": "Backward Propagation",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Backward propagation is the process of updating the weights and biases of a Neural Networks by calculating the gradient of the Cost Function with re"
+  },
+  {
+    "slug": "Bayesian Networks",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- What are Bayesian Networks?"
+  },
+  {
+    "slug": "Bayesian Neural Networks (BNNs)",
+    "tags": [
+      "DeepLearning",
+      "AutoML"
+    ],
+    "preview": "-  Way of measuring Uncertainty in Deep Learning"
+  },
+  {
+    "slug": "Bayesian Optimization",
+    "tags": [
+      "MachineLearning",
+      "AutoML",
+      "DeepLearning"
+    ],
+    "preview": "- Bayesian Optimization, also known as Sequential Model Based Optimization(SMBO) , is a method of Hyperparameter Optimization (HPO) for expensive Blac"
+  },
+  {
+    "slug": "Bellman Equation",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- The Bellman Equation is a fundamental equation in Reinforcement Learning that provides a recursive way to calculate the Reinforcement Learning#Value"
+  },
+  {
+    "slug": "Bidirectional RNNs",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A Bidirectional RNN (BiRNN) is one of the design patterns of Recurrent Neural Networks"
+  },
+  {
+    "slug": "Black-box Search",
+    "tags": [
+      "MachineLearning",
+      "DeepLearning"
+    ],
+    "preview": "- When Hyperparameter Optimization (HPO) does not rely on any internal details of the model, it is referred to as black-box optimization."
+  },
+  {
+    "slug": "Boosting",
+    "tags": [
+      "MachineLearning",
+      "DeepLearning"
+    ],
+    "preview": "- Boosting is a powerful Machine Learning Ensemble Methods  focused on sequentially combining weak learners to create a strong learner by improving pe"
+  },
+  {
+    "slug": "Bundle Adjustment",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Bundle adjustment is an optimization method in Structure from Motion that couples internal camera parameters and essential matrix variables to minim"
+  },
+  {
+    "slug": "Camera Calibration",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Camera calibration is the prerequisite for any task involving 3D geometry in Computer Vision."
+  },
+  {
+    "slug": "Computer Vision",
+    "tags": [
+      "ComputerVision",
+      "NotFinished"
+    ],
+    "preview": "- Spectral Clustering"
+  },
+  {
+    "slug": "Constraint Satisfaction Problems (CSPs)",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- A Constraint Satisfaction Problem (CSP) is a type of problem characterized by a set of variables, each with a specific domain of values, and a set o"
+  },
+  {
+    "slug": "Continual Learning",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- What is Continual Learning?"
+  },
+  {
+    "slug": "Contrastive Learning",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning",
+      "ComputerVision"
+    ],
+    "preview": "- Contrastive Learning is a Self-Supervised Learning technique where the goal is to learn meaningful representations by comparing positive and negativ"
+  },
+  {
+    "slug": "Convolution",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Fundamental method that used in Convolutional Neural Networks"
+  },
+  {
+    "slug": "Convolutional Neural Networks",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "-  A type of Neural Networks mostly used in Computer Vision."
+  },
+  {
+    "slug": "Cost Function",
+    "tags": [
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- Cost functions are essential in training both Neural Networks and Machine Learning algorithms, as they quantify the error between predicted and actu"
+  },
+  {
+    "slug": "Cross Entropy",
+    "tags": [],
+    "preview": "- Cross-entropy measures the difference between two probability distributions for a given set of events or states."
+  },
+  {
+    "slug": "DETR",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- DETR (DEtection TRansformer) reframes object detection as a set prediction problem, combining a Convolutional Neural Networks backbone with a Transf"
+  },
+  {
+    "slug": "Data Augmentation",
+    "tags": [
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- One of the Regularization methods"
+  },
+  {
+    "slug": "Decision Trees",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- Decision trees are a Machine Learning algorithm used for both classification and regression tasks."
+  },
+  {
+    "slug": "Deep Deterministic Policy Gradient (DDPG)",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- DDPG is an off-policy, model-free and one of the Actor-Critic Methods in Reinforcement Learning algorithms designed for continuous action spaces."
+  },
+  {
+    "slug": "Deep Learning",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A subset of Machine Learning that uses Neural Networks with multiple layers (deep architectures) to automatically learn hierarchical representations"
+  },
+  {
+    "slug": "Deep Q-Networks (DQN)",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- One of the Reinforcement Learning algorithm in Function Approximation#Off-Policy Function Approximation."
+  },
+  {
+    "slug": "Depthwise Separable Convolutions",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A type of Convolution in Convolutional Neural Networks"
+  },
+  {
+    "slug": "Diffusion Filter",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- In Computer Vision, a diffusion filter is an image smoothing technique that uses a physics-based analogy. We interpret the image's pixel intensities"
+  },
+  {
+    "slug": "Diffusion Models",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Diffusion models are a type of Generative Models."
+  },
+  {
+    "slug": "Dilated Convolution",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A type of Convolution in Convolutional Neural Networks"
+  },
+  {
+    "slug": "Disparity Estimation",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Disparity Estimation is the process of recovering depth by finding the signed distance (disparity) between the images of the same 3D point in two vi"
+  },
+  {
+    "slug": "Domain Adaptation",
+    "tags": [
+      "AdvancedDeepLearning",
+      "ComputerVision"
+    ],
+    "preview": "- Subfield of Transfer Learning"
+  },
+  {
+    "slug": "Double Q-Learning",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Double Q-Learning is a modification of Q-Learning designed to reduce overestimation bias."
+  },
+  {
+    "slug": "Dropout",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- One of the Regularization methods specific to Deep Learning"
+  },
+  {
+    "slug": "Dual Prediction Model",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- Dual prediction model in Support Vector Machines is a method that reformulates the primal SVM problem into a dual form."
+  },
+  {
+    "slug": "Dyna",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Dyna is a hybrid approach to Reinforcement Learning that combines model-free and model-based methods."
+  },
+  {
+    "slug": "Dynamic Algorithm Configuration (DAC)",
+    "tags": [
+      "AutoML"
+    ],
+    "preview": "- Traditional AutoML treats algorithms as Black-box Search, only observing final outcomes like accuracy, which limits efficiency."
+  },
+  {
+    "slug": "Early Stopping",
+    "tags": [
+      "MachineLearning",
+      "DeepLearning"
+    ],
+    "preview": "- One of the Regularization methods"
+  },
+  {
+    "slug": "Echo State Networks",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Echo State Networks (ESNs) are a type of Recurrent Neural Networks designed to address the vanishing gradient problem by fixing most of the network'"
+  },
+  {
+    "slug": "Eligibility Traces",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Eligibility traces are a mechanism in Reinforcement Learning that assigns credit to past states and actions proportionally to how recently they were"
+  },
+  {
+    "slug": "Encoder Decoder",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- The Encoder-Decoder one of the design patterns of Recurrent Neural Networks"
+  },
+  {
+    "slug": "Ensemble Methods",
+    "tags": [
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- One of the Regularization methods"
+  },
+  {
+    "slug": "Entropy",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- Entropy is a measure of uncertainty or randomness in a probability distribution."
+  },
+  {
+    "slug": "Environments",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- The environment in AI refers to the external context or space in which an Agents interacts."
+  },
+  {
+    "slug": "Epsilon-Greedy",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- One of the simplest ways to define a Reinforcement Learning#Policy  for a Reinforcement Learning model."
+  },
+  {
+    "slug": "Error Measures",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- Error measures in Machine Learning quantify the difference between the true target values and the predicted values of a model. These measures are cr"
+  },
+  {
+    "slug": "Evolutionary Algorithms (EAs)",
+    "tags": [
+      "AutoML"
+    ],
+    "preview": "- Evolutionary Algorithms (EAs) are population-based, metaheuristic optimization methods inspired by biological evolution (natural selection, mutation"
+  },
+  {
+    "slug": "First Order Predicate Logic",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Why we need predicate logic if we have propositional logic?"
+  },
+  {
+    "slug": "Forward Propagation",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Forward propagation is the process of calculating the output of a Neural Networks by sequentially applying linear transformations and Activation Fun"
+  },
+  {
+    "slug": "Foundation Models",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Foundation Models are powerful, large-scale models trained on massive and diverse datasets using primarily Self-Supervised Learning methods."
+  },
+  {
+    "slug": "Function Approximation",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Function approximation in Reinforcement Learning is used to represent value functions , models, or policies in a more compact and generalizable way,"
+  },
+  {
+    "slug": "GPT",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- GPT (Generative Pre-trained Transformer) is a decoder-only Transformers architecture developed by OpenAI."
+  },
+  {
+    "slug": "GRUs",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- GRUs (Gated Recurrent Units) is one of the model types of Recurrent Neural Networks."
+  },
+  {
+    "slug": "Game Tree Search",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Game Tree Search involves algorithms designed to solve decision-making problems modeled as games."
+  },
+  {
+    "slug": "General Methodology",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "==Important:== This file is not directly related to the subject but serves more as a guide on how to approach a Deep Learning problem."
+  },
+  {
+    "slug": "Generative Adversarial Networks (GANs)",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A Generative Adversarial Network (GAN) is a type of Generative Models consisting of two Neural Networks (a generator and a discriminator) trained in"
+  },
+  {
+    "slug": "Generative Models",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Generative Models are a class of machine learning models that use Neural Networks to learn the underlying data distribution and generate new, synthe"
+  },
+  {
+    "slug": "Gradient Boosted Decision Trees",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- Gradient Boosted Decision Trees is an Ensemble Methods learning method that combines Decision Trees (as weak learners) in a sequential Boosting fram"
+  },
+  {
+    "slug": "Gradient Descent",
+    "tags": [
+      "MachineLearning",
+      "DeepLearning"
+    ],
+    "preview": "- Gradient descent is an optimization algorithm which is commonly-used to train Machine Learning models and Neural Networks."
+  },
+  {
+    "slug": "Graph Attention Networks (GATs)",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Graph Attention Networks (GATs) are an architecture family within Graph Neural Networks (GNNs) and it extend Graph Convolutional Networks (GCN) by r"
+  },
+  {
+    "slug": "Graph Convolutional Networks (GCN)",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Graph Convolutional Networks (GCNs) are an architecture family within Graph Neural Networks (GNNs) that lets standard Neural Networks learn directly"
+  },
+  {
+    "slug": "Graph Neural Networks (GNNs)",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Graph Neural Networks (GNNs) are a type of Neural Networks in Deep Learning designed for relational, graph-structured data."
+  },
+  {
+    "slug": "Grouped Convolution",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A type of Convolution in Convolutional Neural Networks"
+  },
+  {
+    "slug": "Heuristic Search",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Heuristic search algorithms are strategies used for problem-solving and decision-making, which employ heuristics to find solutions more efficiently "
+  },
+  {
+    "slug": "Hierarchical 3D Voxel Convolutions",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Hierarchical 3D Voxel Convolution is a variant of 3D Voxel Convolutions that processes multi-resolution voxel grids to handle 3D data more efficient"
+  },
+  {
+    "slug": "Horn-Schunck Model",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- One of the first and most basic methods of Optical Flow in Computer Vision"
+  },
+  {
+    "slug": "Hyperparameter Optimization (HPO)",
+    "tags": [
+      "MachineLearning",
+      "DeepLearning",
+      "AutoML"
+    ],
+    "preview": "- Hyperparameter optimization refers to the process of selecting the best set of hyperparameters for a Machine Learning and Deep Learning model to max"
+  },
+  {
+    "slug": "Ill-Conditioning",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Ill-conditioning in Gradient Descent happens when the cost function has narrow, steep valleys, causing gradients to oscillate and slow down converge"
+  },
+  {
+    "slug": "Image Generation",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "==Important:== This note is specialized version of Generative Models note, which covers more model details. If you want to see details please refer th"
+  },
+  {
+    "slug": "Instance Segmentation",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- One of the main tasks of Convolutional Neural Networks and Computer Vision"
+  },
+  {
+    "slug": "Interpretability of AutoML",
+    "tags": [
+      "AutoML"
+    ],
+    "preview": "- Interpretability in AutoML addresses the crucial challenge of understanding not only the final machine learning (ML) system returned by an AutoML pr"
+  },
+  {
+    "slug": "KL Divergence",
+    "tags": [],
+    "preview": "- KL Divergence = Kullback-Leibler Divergence"
+  },
+  {
+    "slug": "LSTM",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- LSTMs (Long Short-Term Memory) is one of the model types of Recurrent Neural Networks."
+  },
+  {
+    "slug": "Learning Rate Schedules",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A learning rate, denoted as , is a hyperparameter that controls the step size at each iteration of the training process."
+  },
+  {
+    "slug": "Linear Regression",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- Is a Machine Learning algorithm more specifically it is a Supervised Machine Learning algorithm."
+  },
+  {
+    "slug": "Local Search",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Local Search Algorithms are a family of algorithms used for optimization and search problems where the path to the solution is not important, but th"
+  },
+  {
+    "slug": "Logical Entailment",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Logical entailment is a fundamental concept in logic that connects syntax (formulas) with semantics (models)."
+  },
+  {
+    "slug": "Logistic Regression",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- Logistic regression is a Supervised Machine Learning method used for classification in Machine Learning."
+  },
+  {
+    "slug": "Machine Learning",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- Classic machine learning refers to algorithms that improve their performance at a task through experience, typically by learning patterns from data "
+  },
+  {
+    "slug": "Many to Many RNNs",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Many-to-Many RNNs one the design patterns of Recurrent Neural Networks"
+  },
+  {
+    "slug": "Many to One RNNs",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Many-to-One RNNs is one of the design patterns of Recurrent Neural Networks"
+  },
+  {
+    "slug": "Markov Chain Monte Carlo (MCMC)",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Another tool to approximate the posterior  in Bayesian Neural Networks (BNNs)."
+  },
+  {
+    "slug": "Markov Decision Problem",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- The Markov Decision Process (MDP) is a mathematical framework for modeling decision-making under uncertainty."
+  },
+  {
+    "slug": "Maximum Likelihood",
+    "tags": [],
+    "preview": "- MLE = Maximum Likelihood Estimation"
+  },
+  {
+    "slug": "Message Passing Neural Networks (MPNN)",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Message Passing Neural Networks (MPNNs) are an architecture family within Graph Neural Networks (GNNs)"
+  },
+  {
+    "slug": "Meta Learning",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Meta-Learning, or \"learning to learn,\" trains models to adapt quickly to new tasks with minimal data or fine-tuning by optimizing their ability to g"
+  },
+  {
+    "slug": "Meta-Learning for HPO",
+    "tags": [
+      "AutoML"
+    ],
+    "preview": "- Meta-learning uses experience from previous tasks to speed up learning on new tasks."
+  },
+  {
+    "slug": "Metric Learning",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Metric learning is used to construct a structured embedding space where similar items are close together and dissimilar ones are far apart."
+  },
+  {
+    "slug": "Momentum",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Momentum is an optimization technique used to accelerate Gradient Descent by adding a fraction of the previous update vector to the current update."
+  },
+  {
+    "slug": "Monte Carlo Control",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Monte Carlo (MC) prediction is a method used in Reinforcement Learning"
+  },
+  {
+    "slug": "Monte Carlo Methods",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Monte Carlo (MC) methods are a class of Reinforcement Learning techniques that learn from experience by repeatedly sampling episodes of interaction."
+  },
+  {
+    "slug": "Monte Carlo Prediction",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Monte Carlo (MC) prediction is a method used in Reinforcement Learning to estimate the value function of a policy based on sampled episodes."
+  },
+  {
+    "slug": "Monte Carlo Tree Search",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Monte Carlo Tree Search (MCTS) is a Reinforcement Learning algorithm."
+  },
+  {
+    "slug": "Multi-Fidelity Optimization",
+    "tags": [
+      "AutoML",
+      "DeepLearning"
+    ],
+    "preview": "- Multi-fidelity optimization speeds up Black-box Search in Hyperparameter Optimization (HPO)."
+  },
+  {
+    "slug": "Multi-Layer Perceptrons (MLPs)",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A Multi-Layer Perceptron (MLP) is a type of feedforward Neural Networks"
+  },
+  {
+    "slug": "Multi-armed Bandits",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- The Multi-Armed Bandit (MAB) problem is a foundational problem in Reinforcement Learning that models the trade-off between exploration (trying new a"
+  },
+  {
+    "slug": "Multi-criteria Optimization in BO",
+    "tags": [
+      "AutoML"
+    ],
+    "preview": "- Bayesian Optimization is traditionally applied to problems with a single black-box objective function."
+  },
+  {
+    "slug": "Multi-criteria Optimization",
+    "tags": [
+      "AutoML"
+    ],
+    "preview": "- Also know as multi-objective optimization, Pareto optimization."
+  },
+  {
+    "slug": "MultiModel Fusion",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Multimodal fusion in Multimodal Deep Learning refers to the process of combining information from multiple modalities into a unified representation "
+  },
+  {
+    "slug": "Multimodal Deep Learning",
+    "tags": [
+      "AdvancedDeepLearning",
+      "ComputerVision"
+    ],
+    "preview": "- Multimodal Deep Learning refers to the computational approach of integrating and learning from multiple heterogeneous data modalities (such as image"
+  },
+  {
+    "slug": "Multitask Learning",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Multitask learning is a technique where Parameter Sharing & Tying#Parameter Sharing regularization method used."
+  },
+  {
+    "slug": "Neural Architecture Search (NAS)",
+    "tags": [
+      "DeepLearning",
+      "AutoML"
+    ],
+    "preview": "- NAS is a subset of Hyperparameter Optimization (HPO) (HPO) focusing on automatically designing Neural Networks architectures instead of manually cra"
+  },
+  {
+    "slug": "Neural Networks",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A computational model inspired by the human brain's neural structure, consisting of interconnected layers of nodes (neurons) that process input data"
+  },
+  {
+    "slug": "Neural Turing Machines",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Neural Turing Machines (NTMs) are a hybrid model that combines the pattern recognition capabilities of  Recurrent Neural Networks with the algorithm"
+  },
+  {
+    "slug": "Normalization Layers",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Normalization layers are techniques applied to Neural Networks Activation Functions or inputs to stabilize the learning process by maintaining consi"
+  },
+  {
+    "slug": "Object Detection",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- One of the main tasks of Convolutional Neural Networks and Computer Vision"
+  },
+  {
+    "slug": "Off-Policy Learning",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Off-policy learning refers to a Reinforcement Learning approach where the agent learns about a target policy () while following a behavior policy ()"
+  },
+  {
+    "slug": "One to Many RNNs",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- One-to-Many RNNs is one of the design patterns of Recurrent Neural Networks"
+  },
+  {
+    "slug": "Optical Flow with Deep Learning",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Latest and SOTA method of Optical Flow in Computer Vision"
+  },
+  {
+    "slug": "Optical Flow",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- In  Computer Vision optical flow is apparent motion of objects, surfaces, and edges described as a dense vector field  at every pixel ."
+  },
+  {
+    "slug": "Overfitting",
+    "tags": [
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- In Machine Learning and Deep Learning, overfitting occurs when an algorithm fits too closely or even exactly to its training data."
+  },
+  {
+    "slug": "Panoptic Segmentation",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- One of the main tasks of Convolutional Neural Networks and Computer Vision"
+  },
+  {
+    "slug": "Parameter Initialization",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Parameter initialization refers to the process of assigning initial values to the weights and biases of a Neural Networks before training."
+  },
+  {
+    "slug": "Parameter Sharing & Tying",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "One of the Regularization methods specific to Deep Learning"
+  },
+  {
+    "slug": "Planning",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- What is Action Planning?"
+  },
+  {
+    "slug": "Point Transformer",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- One of the models type of Vision Transformers designed for 3D point cloud data."
+  },
+  {
+    "slug": "Point-based Convolutions",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Point-based Convolutions are a class of operations that work directly on raw 3D point clouds without voxelization."
+  },
+  {
+    "slug": "Policy Gradient Methods",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Policy gradient methods are a class of Reinforcement Learning algorithms that optimize the agent's behavior policy directly."
+  },
+  {
+    "slug": "Policy Iteration",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Policy Iteration algorithm is a Reinforcement Learning algorithm that used Bellman Equation."
+  },
+  {
+    "slug": "Pooling",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A method used in Convolution of Convolutional Neural Networks to reduce the representation and make more manageable."
+  },
+  {
+    "slug": "PreConditioning",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Preconditioning modifies Gradient Descent by applying a preconditioning matrix to scale updates in each direction, making the cost function landscap"
+  },
+  {
+    "slug": "Predicting Learning Curves",
+    "tags": [
+      "MachineLearning",
+      "DeepLearning",
+      "AutoML"
+    ],
+    "preview": "- Instead of treating Hyperparameter Optimization (HPO) as purely Black-box Search, we can monitor training dynamics online (learning curves)."
+  },
+  {
+    "slug": "Prior-Fitted Networks (PFNs)",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Way of measuring Uncertainty in Deep Learning"
+  },
+  {
+    "slug": "Prioritized Sweeping",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Prioritized Sweeping is an enhanced planning method used in Dyna that focuses computational resources on the most important state-action pairs."
+  },
+  {
+    "slug": "Projection-based Convolutions",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Projection-based Convolution networks handle 3D data by projecting it into 2D images, allowing the use of efficient 2D CNNs."
+  },
+  {
+    "slug": "Propositional Logic",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "Rational Agents & Knowledge Bases"
+  },
+  {
+    "slug": "Q-Learning",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Q-Learning is an off-policy TD Control algorithm used to learn the optimal action-value function , independent of the agent's behavior policy."
+  },
+  {
+    "slug": "RNNs with Attention",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Recurrent Neural Networks with Attention extend traditional RNNs by incorporating an attention mechanism."
+  },
+  {
+    "slug": "Recurrent Neural Networks",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Recurrent Neural Networks (RNNs) are a type of Neural Networks in Deep Learning designed for sequential or time-series data."
+  },
+  {
+    "slug": "Regularization Cocktails",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- One of the Regularization methods specific to Deep Learning"
+  },
+  {
+    "slug": "Regularization",
+    "tags": [
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- Regularization in Machine Learning and Deep Learning is a technique used to reduce Overfitting by adding a penalty  to the model’s complexity."
+  },
+  {
+    "slug": "Reinforcement Learning",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Reinforcement learning (RL) is a Machine Learning technique that trains software to make optimal decisions."
+  },
+  {
+    "slug": "Representation Learning",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A type of machine learning where the system automatically discovers the representations or features needed for classification or detection from raw "
+  },
+  {
+    "slug": "SARSA",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- SARSA (State-Action-Reward-State-Action) is an on-policy TD Control algorithm used to learn the action-value function  for a given policy."
+  },
+  {
+    "slug": "SAT Solving",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Sat Problem/Solving:"
+  },
+  {
+    "slug": "STRIPS",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Building on the general Planning framework, STRIPS provides a concrete action representation that separates preconditions and effects to drive effic"
+  },
+  {
+    "slug": "Sample Mining",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Sample mining refers to the process of selecting the most informative combinations (pairs or triplets) of training samples to improve learning effic"
+  },
+  {
+    "slug": "Scene Flow",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Scene Flow is defined as 3D optical flow utilizing a stereo or depth camera."
+  },
+  {
+    "slug": "Score Matching",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- What is Score Function ?"
+  },
+  {
+    "slug": "Self-Attention",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Self-attention, also known as intra-attention, is a mechanism in Transformers in Neural Networks that relates different positions of a single sequen"
+  },
+  {
+    "slug": "Self-Distillation",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Self-Distillation is a form of Self-Supervised Learning where a model (student) learns from its own past predictions (teacher), without requiring gr"
+  },
+  {
+    "slug": "Self-Supervised Learning",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning",
+      "ComputerVision"
+    ],
+    "preview": "- Self-Supervised Learning allows models to learn useful representations from unlabeled data using pretext tasks, where supervision signals (labels) a"
+  },
+  {
+    "slug": "Semantic Segmentation",
+    "tags": [
+      "DeepLearning",
+      "ComputerVision"
+    ],
+    "preview": "- One of the main tasks of Convolutional Neural Networks andComputer Vision"
+  },
+  {
+    "slug": "Semi-Supervised Learning",
+    "tags": [
+      "DeepLearning",
+      "ComputerVision"
+    ],
+    "preview": "- Semi-Supervised Learning aims to exploit unlabeled data to reduce the need for large amounts of labeled data."
+  },
+  {
+    "slug": "Shallow Learning",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A form of machine learning where the model uses a fixed number of layers usually one or two hidden layers."
+  },
+  {
+    "slug": "Shrinkage Methods",
+    "tags": [
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- One of the Regularization methods"
+  },
+  {
+    "slug": "Similarity Learning",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Similarity learning is used in tasks like comparison, ranking, and recognition, where traditional supervised learning (classification or regression)"
+  },
+  {
+    "slug": "Soft Actor-Critic (SAC)",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Soft Actor-Critic (SAC) is an off-policy, model-free algorithm under the Actor-Critic Methods in Reinforcement Learning designed for continuous acti"
+  },
+  {
+    "slug": "Softmax",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- One of the ways to define a Reinforcement Learning#Policy  for a Reinforcement Learning model."
+  },
+  {
+    "slug": "Sparse Convolutions",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Sparse Convolution is a variant of standard convolution that operates only on non-empty (active) locations within sparse tensors, like voxelized 3D "
+  },
+  {
+    "slug": "Spatially Separable Convolution",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A type of Convolution in Convolutional Neural Networks"
+  },
+  {
+    "slug": "Spectral Clustering",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Spectral clustering is a technique that groups data by first representing it as a graph, with data points as nodes and similarity (affinity) as edge"
+  },
+  {
+    "slug": "Stereo Reconstruction",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Stereo reconstruction is the logical next step after Camera Calibration, moving from understanding single cameras to recovering 3D structure from mu"
+  },
+  {
+    "slug": "Stochastic Gradient Descent (SGD)",
+    "tags": [],
+    "preview": "==Important:== Its actually called mini-batch but in lecture it named as SGD so we will use it like that."
+  },
+  {
+    "slug": "Structure from Motion",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Structure from Motion is the general case of Stereo Reconstruction. It includes multiple cameras or the same camera moved in space and observing a s"
+  },
+  {
+    "slug": "Supervised Embedding Losses",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Why use new losses then Contrastive or triplet Loss ?"
+  },
+  {
+    "slug": "Support Vector Machines",
+    "tags": [
+      "MachineLearning"
+    ],
+    "preview": "- A Support Vector Machine (SVM) is a Machine Learning algorithm, specifically a Supervised Machine Learning technique."
+  },
+  {
+    "slug": "Surrogate Model",
+    "tags": [
+      "AutoML",
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- A surrogate model  approximates the true objective function  and is used to reduce the number of expensive evaluations."
+  },
+  {
+    "slug": "Swin Transformer",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Swin Transformer is a hierarchical Vision Transformers that uses shifted window-based self-attention."
+  },
+  {
+    "slug": "T5",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- T5 (Text-to-Text Transfer Transformer) is an encoder-decoder Transformers model developed by Google Research in 2020."
+  },
+  {
+    "slug": "TD Control",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- TD Control is optimization method in Temporal Difference Learning for policies."
+  },
+  {
+    "slug": "TD Prediction",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- TD Prediction is a estimate method in Temporal Difference Learning used to estimate the state value function  for a given policy ."
+  },
+  {
+    "slug": "TD vs MC",
+    "tags": [],
+    "preview": "| Aspect                        | Monte Carlo (MC)                                                                                | Temporal Differenc"
+  },
+  {
+    "slug": "TD3",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Twin Delayed Deep Deterministic Policy Gradient (TD3) is an off-policy, model-free algorithm under the Actor-Critic Methods in Reinforcement Learnin"
+  },
+  {
+    "slug": "TV Minimization",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- In Computer Vision, Total Variation (TV) Minimization is another, more robust way to do edge-preserving smoothing, which falls under the category of"
+  },
+  {
+    "slug": "Teacher Forcing",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Teacher forcing is a design pattern for Recurrent Neural Networks."
+  },
+  {
+    "slug": "Temporal Difference Learning",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- A method to calculate value functions in Reinforcement Learning via using Bellman Equation idea."
+  },
+  {
+    "slug": "The Perceptron",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- The Perceptron is a type of linear classifier used as the building block of Neural Networks."
+  },
+  {
+    "slug": "TrackFormer",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- TrackFormer extends DETR to handle multi-object tracking (MOT)."
+  },
+  {
+    "slug": "Transfer Learning",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- What is Transfer Learning?"
+  },
+  {
+    "slug": "Transformers",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Transformers are aNeural Networks architecture designed to handle sequential data efficiently by relying on Attention mechanisms rather than Recurre"
+  },
+  {
+    "slug": "Transposed Convolution",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A type of Convolution in Convolutional Neural Networks"
+  },
+  {
+    "slug": "Tree of Parzen Estimators (TPE)",
+    "tags": [
+      "AutoML",
+      "DeepLearning"
+    ],
+    "preview": "- TPE(Tree of Parzen Estimators) is a Bayesian Optimization method that uses non-parametric models to guide hyperparameter search."
+  },
+  {
+    "slug": "Uncertainty in AI",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- What is Uncertainty in AI?"
+  },
+  {
+    "slug": "Uncertainty in Deep Learning",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- Uncertainty in Deep Learning refers to the model's lack of confidence in its predictions or its inability to provide precise estimates due to variab"
+  },
+  {
+    "slug": "Underfitting",
+    "tags": [
+      "DeepLearning",
+      "MachineLearning"
+    ],
+    "preview": "- In Machine Learning and Deep Learning, underfitting occurs when an algorithm fails to capture the underlying patterns in the training data, resultin"
+  },
+  {
+    "slug": "Uninformed Search",
+    "tags": [
+      "ArtificialIntelligence"
+    ],
+    "preview": "- Uninformed search, also known as blind search, is a class of algorithms for searching a solution without any additional information about the domain"
+  },
+  {
+    "slug": "Upper Confidence Bound (UCB)",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- One of the ways to define a Reinforcement Learning#Policy  for a Reinforcement Learning model."
+  },
+  {
+    "slug": "Value Iteration",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- Value iteration is an algorithm used to compute the optimal value function  and derive the optimal policy  for a Markov Decision Problem (MDP)."
+  },
+  {
+    "slug": "Variational Autoencoders (VAEs)",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A Variational Autoencoder (VAE) is a type of Generative Models that extends traditional Autoencoders by incorporating probabilistic latent variables"
+  },
+  {
+    "slug": "Variational Inference",
+    "tags": [
+      "DeepLearning"
+    ],
+    "preview": "- A tool to approximate the posterior  in Bayesian Neural Networks (BNNs)."
+  },
+  {
+    "slug": "Variational Methods",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- Variational methods are a class of algorithms in image processing that re-frame problems like denoising as energy minimization problems."
+  },
+  {
+    "slug": "ViT",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- ViT (Vision Transformer) is the first pure transformers architecture applied directly to images without convolution."
+  },
+  {
+    "slug": "Video Segmentation",
+    "tags": [
+      "ComputerVision"
+    ],
+    "preview": "- One of the core tasks of Computer Vision, but it is a complex task to solve."
+  },
+  {
+    "slug": "Vision Transformers",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- Vision Transformers (ViTs) adapt the standard Transformers architecture—originally designed for sequential text—to visual inputs such as images or v"
+  },
+  {
+    "slug": "World Models",
+    "tags": [
+      "DeepLearning",
+      "AdvancedDeepLearning",
+      "ComputerVision"
+    ],
+    "preview": "- A World Model goes beyond standard Foundation Models by learning an internal representation of the environment's physics and dynamics."
+  },
+  {
+    "slug": "iGPT",
+    "tags": [
+      "AdvancedDeepLearning"
+    ],
+    "preview": "- One of the models type of Vision Transformers."
+  },
+  {
+    "slug": "n-Step Bootstrapping",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- n-step bootstrapping is a combined method in Reinforcement Learning by using updates based on the cumulative rewards over multiple time steps (n-ste"
+  },
+  {
+    "slug": "λ-Return",
+    "tags": [
+      "ReinforcementLearning"
+    ],
+    "preview": "- The lambda return in Reinforcement Learning is a way to combine n-Step Bootstrapping  into a single return value to update value functions."
+  }
+]
