@@ -1,28 +1,16 @@
 # Shika
 
-A knowledge base for my AI/ML master's notes from the University of Freiburg. 205 notes across 7 courses, rendered from an Obsidian vault.
+A knowledge base for my AI/ML master's notes from the University of Freiburg. 205 notes across 7 courses, rendered from my Obsidian vault.
 
-**Live:** [shika.vercel.app](https://shika.vercel.app) _(update once deployed)_
+You can use/download notes for free I dont ask anything for retun its fully free. 
 
-## Stack
+## Content
+The content in the notes are my own summaries of the courses I took based on the slides and source materials. So there might be some errors, so if you see any critical ones please let me know via [email](mailto:berkeceylan12@hotmail.com). 
 
-React + Vite, Tailwind CSS, react-markdown with KaTeX for math, custom Obsidian wikilink parser.
-
-## Local setup
-
-1. Clone the repo
-2. Place your Obsidian vault at `./vault` (or symlink it)
-3. Run the prebuild to generate notes and search index:
-   ```
-   npm run prebuild
-   ```
-4. Start the dev server:
-   ```
-   npm run dev
-   ```
+Also if you want to improve or add new lectures to this repository, you can download the vault folder and send me the updated files or open a PR with the changes. 
 
 ## Deployment
+The app is deployed on Vercel at https://shika-kb.vercel.app/
 
-Build command: `vite build` — output goes to `dist/`. The generated `public/` files are committed to the repo so Vercel doesn't need vault access.
+>Hope its helpful for someones out there.
 
-See `docs/deployment.md` for details.

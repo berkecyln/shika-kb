@@ -120,5 +120,13 @@ const archive = archiver('zip', { zlib: { level: 6 } })
 archive.pipe(createWriteStream(OUT_ZIP))
 archive.on('error', err => { throw err })
 archive.on('close', () => console.log(`  ✓ zip: ${(archive.pointer() / 1024 / 1024).toFixed(1)} MB`))
-archive.directory(VAULT_REPO, 'shika-notes')
+archive.directory(VAULT_ROOT, 'shika-notes', (entry) => {
+  const parts = entry.name.split('/')
+  const name = parts[parts.length - 1]
+  if (parts.includes('Master Project')) return false
+  if (name.endsWith('.canvas')) return false
+  if (name === 'Weekly To-Do.md') return false
+  if (!parts.includes('Repo') && parts.length > 1 && !/^00-/i.test(name)) return false
+  return entry
+})
 archive.finalize()
